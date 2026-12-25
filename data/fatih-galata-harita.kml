@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Fatih ve Galata Tarihi Fotoğraf Haritası (120 Nokta)</name>
+    <description>Fatih (Tarihi Yarımada) ve Galata/Karaköy/Tophane çevresi tarihi yapılar, çeşmeler, sarnıçlar, saraylar, hanlar, müzeler ve çok katmanlı binalar.</description>
+    <Style id="cat-katmanli">
+      <IconStyle>
+        <color>ff0b9ef5</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-saray">
+      <IconStyle>
+        <color>ff481de1</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-sarnic">
+      <IconStyle>
+        <color>ffe9a50e</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-cesme">
+      <IconStyle>
+        <color>ffd4b606</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-cami">
+      <IconStyle>
+        <color>ff81b910</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-kilise_sinagog">
+      <IconStyle>
+        <color>fff65c8b</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-han_carsi">
+      <IconStyle>
+        <color>ff0677d9</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-muze">
+      <IconStyle>
+        <color>ff9948ec</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-meydan_sur">
+      <IconStyle>
+        <color>ff8b7464</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="cat-galata_ceneviz">
+      <IconStyle>
+        <color>ff1673f9</color>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>Çok Katmanlı &amp; Antik Kalıntılar (15)</name>
+      <Placemark>
+        <name>Balıkesir Han (4 Dönem Katmanlı Bina)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans, Osmanlı, Cumhuriyet (2.–20. yy)<br/><b>Semt:</b> Alemdar / Cağaloğlu<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#1)<br/><br/>Alayköşkü Caddesi üzerinde tek bir yapıda 4 dönemi üst üste gösteren meşhur bina: en altta ~1800 yıllık Roma sarnıcı, üstünde Bizans kemerleri, orta katta Osmanlı taş duvarları, en üstte 1920&apos;ler Cumhuriyet katları yer alır.<br/><br/><b>Çekim İpucu:</b> Dış cephe kesitini tam karşı kaldırımdan dikey kadrajla çekin; alttaki taş-tuğla geçişlerini ve üst kat sıva farkını detay lensle yakınlaştırın.<br/><b>Cumartesi / Giriş:</b> Özel mülk olduğu için içi ziyarete kapalı; sadece dışarıdan 7/24 fotoğraflanabilir.]]></description>
+        <Point><coordinates>28.977009,41.01043,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Milion Taşı (Dünyanın Sıfır Noktası)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans (4. yy)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#8)<br/><br/>Roma ve Bizans döneminde Mese caddesinin başlangıcı ve imparatorluğun tüm şehirlerinin uzaklığının ölçüldüğü sıfır noktası olan tetrapylon kalıntısı.<br/><br/><b>Çekim İpucu:</b> Yerebatan çıkışının hemen köşesinde alçak seviyeden kadrajlayıp arka planda tramvay veya Ayasofya kubbesini silik bırakarak ölçek katın.<br/><b>Cumartesi / Giriş:</b> Açık alan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.978018,41.008067,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Theodosius Dikilitaşı (Mısır Obeliski)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans (MÖ 1450 / MS 390)<br/><b>Semt:</b> Sultanahmet Meydanı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#10)<br/><br/>MÖ 15. yüzyılda Mısır&apos;da Karnak Tapınağı için yekpare pembe granitten yontulup 390 yılında I. Theodosius tarafından İstanbul Hipodromu&apos;nun spinasına dikilen 3500 yıllık anıt.<br/><br/><b>Çekim İpucu:</b> Altındaki mermer Bizans kaidesinde imparatorun hipodrom locasını gösteren kabartmaları yakın çekin; ardından dikilitaşı Sultanahmet minareleriyle yan yana kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.974842,41.005405,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yılanlı Sütun (Burmalı Sütun)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Antik / Roma, Bizans (MÖ 479)<br/><b>Semt:</b> Sultanahmet Meydanı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#11)<br/><br/>Yunan şehir devletlerinin Perslere karşı kazandığı Plataea zaferi anısına bronzdan dökülüp Delfi&apos;den Konstantinopolis Hipodromu&apos;na getirilen antik bronz sütun.<br/><br/><b>Çekim İpucu:</b> Çukur alan içinde kaldığı için korkuluk hizasından tele lensle üç yılan gövdesinin burgu dokusunu netleyin.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.97511,41.005665,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Örme Dikilitaş (Konstantinos Sütunu)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans (4.–10. yy)<br/><b>Semt:</b> Sultanahmet Meydanı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#12)<br/><br/>VII. Konstantinos Porphyrogennetos döneminde onarılan 32 metrelik kesme taş sütun; bir zamanlar üzeri yaldızlı bronz levhalarla kaplıydı ve 1204 Latin istilasında söküldü.<br/><br/><b>Çekim İpucu:</b> Taş dokusundaki eski bronz pim deliklerini gösterecek çapraz yan ışıkla (öğleden sonra batıdan) çekin.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.974844,41.005397,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hipodrom Sphendone Duvarı</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans (3.–4. yy)<br/><b>Semt:</b> Sultanahmet / Cankurtaran<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#14)<br/><br/>Konstantinopolis Hipodromu&apos;nun güney yarım daire dönüşünü taşıyan devasa kavisli Roma tuğla-taş istinat duvarı ve altındaki tonozlu galeriler; eğimli arazide mühendislik harikasıdır.<br/><br/><b>Çekim İpucu:</b> Marmara&apos;ya inen sokaktan (Endüstri Meslek Lisesi yanı) devasa tuğla kemerleri alttan yukarı geniş açıyla çekin; çok az fotoğrafçı burayı bilir.<br/><b>Cumartesi / Giriş:</b> Açık sokak cephesi, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.975833,41.006389,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gotlar Sütunu &amp; Gülhane Parkı</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Osmanlı, Cumhuriyet (3.–4. yy)<br/><b>Semt:</b> Gülhane / Sarayburnu<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#23)<br/><br/>İstanbul&apos;da Roma döneminden yerinde sapasağlam kalmış en eski anıt olan 18,5 metrelik Prokonnesos mermer sütunu; parkın kendisi ise Saray hasbahçesinden Cumhuriyet halk parkına dönüşmüştür.<br/><br/><b>Çekim İpucu:</b> Ağaçlar arasında yükselen sütunun altındaki Latince zafer kitabesini ve Korint başlığını dikey kadraja alın.<br/><b>Cumartesi / Giriş:</b> Gülhane Parkı Cumartesi ücretsiz açık (06:00–22:30).]]></description>
+        <Point><coordinates>28.985556,41.014444,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Azize Euphemia Martyrionu Kalıntıları</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Antik / Roma, Bizans (5. yy)<br/><b>Semt:</b> Sultanahmet / Adliye Yanı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#36)<br/><br/>Antik Antiochos Sarayı&apos;nın altıgen yemek salonunun (5. yy) sonradan şehit Azize Euphemia kilisesine dönüştürülmesiyle kalan ve bugün açık hava kazısı olarak görülebilen nadir kalıntı.<br/><br/><b>Çekim İpucu:</b> Eski Adliye bahçesi tarafındaki yürüyüş yolunun korkuluklarından aşağı doğru tuğla apsis ve freskli duvar izlerini çekin.<br/><b>Cumartesi / Giriş:</b> Dışarıdan korkuluk hizası 7/24 görülür (ücretsiz).]]></description>
+        <Point><coordinates>28.975344,41.007293,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Balkapanı Hanı (Bizans Mahzenli Han)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (6.–16. yy)<br/><b>Semt:</b> Tahtakale<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#5)<br/><br/>Osmanlı&apos;da bal, yağ ve hububat borsası olan hanın avlusunun altında devasa tuğla tonozlu bir Bizans sarnıcı/mahzeni uzanır; Venediklilerden beri ticaret merkezi kalmıştır.<br/><br/><b>Çekim İpucu:</b> Geniş kemerli taş avlusunu üst kat ahşap korkulukları veya eski esnaf tabelalarıyla beraber çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi gün boyu (esnaf saatleri 09:00–18:00) avlu ücretsiz gezilir.]]></description>
+        <Point><coordinates>28.968627,41.016903,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Büyük Valide Han &amp; Bizans İrene Kulesi</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (11.–17. yy)<br/><b>Semt:</b> Çakmakçılar / Mercan<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#7)<br/><br/>Kösem Sultan&apos;ın 1651&apos;de yaptırdığı üç avlulu dev han; tam köşesinde ise Bizans döneminden kalma taş İrene Kulesi yükselir — iki çağın aynı yapı kompleksinde birleştiği nadir noktadır.<br/><br/><b>Çekim İpucu:</b> Avludaki kemerli revakları, küçük mescidi ve taş İrene Kulesi&apos;ni avlu içinden kadrajlayın (çatı genelde kilitli).<br/><b>Cumartesi / Giriş:</b> Cumartesi 09:00–18:00 arası avlular ücretsiz açık.]]></description>
+        <Point><coordinates>28.968461,41.013134,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Çemberlitaş Sütunu (Konstantin Sütunu)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans, Osmanlı (330)<br/><b>Semt:</b> Çemberlitaş<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#12)<br/><br/>İmparator Konstantin&apos;in 330&apos;da Yeni Roma&apos;nın açılışı için Konstantin Forumu ortasına diktiği 35 metrelik porfir sütun; Osmanlı&apos;da yangınlara karşı demir çemberlerle sarıldığı için bugünkü adını aldı.<br/><br/><b>Çekim İpucu:</b> Peykhane sokağı tarafından güneşi arkaya alıp morumsu porfir taş dokusunu ve üzerindeki demir çemberleri yakınlaştırın.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.971283,41.008553,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Theodosius Zafer Takı Kalıntıları (Forum Tauri)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans (393)<br/><b>Semt:</b> Beyazıt / Ordu Cad.<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#18)<br/><br/>Roma İmparatoru I. Theodosius&apos;un 393&apos;te yaptırdığı dev Forum Tauri zafer takından günümüze ulaşan ve tramvay yolunun hemen yanında duran devasa gözyaşı desenli mermer sütun tamburları.<br/><br/><b>Çekim İpucu:</b> Ordu Caddesi üzerindeki kaldırımdan dev mermer sütunlardaki kabartma budak/gözyaşı dokusunu makro/tele ile çekin.<br/><b>Cumartesi / Giriş:</b> Açık cadde üzeri, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.963611,41.009722,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kıztaşı (Markianos Sütunu)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans (455)<br/><b>Semt:</b> Kıztaşı / Fatih<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#1)<br/><br/>İmparator Markianos adına 455&apos;te dikilmiş kırmızı-gri granit sütun; kaidesindeki iki kanatlı Nike (zafer tanrıçası) kabartması halk arasında kıza benzetildiği için Kıztaşı adını aldı.<br/><br/><b>Çekim İpucu:</b> Dar meydanın içinden alttaki kartal/Nike kabartmalı mermer kaideyi detay lensle, ardından sütunun tamamını çevredeki apartmanlarla çekin.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.9503,41.01543,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yeraltı Camii (Kurşunlu Mahzen)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (6.–8. yy / 1756)<br/><b>Semt:</b> Karaköy Sahil<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#22)<br/><br/>Bizans döneminde Haliç&apos;e çekilen ünlü zincirin kuzey ucunu tutan Kastellion Kalesi&apos;nin bodrum tonozu; 1756&apos;da 54 kalın taş payeli yeraltı camisine dönüştürüldü.<br/><br/><b>Çekim İpucu:</b> Basık kemerli loş yeraltı sütun koridorunu ve yeşil ışıklı sahabe türbesi bölmesini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet vakitleri dışı ücretsiz açık.]]></description>
+        <Point><coordinates>28.976702,41.022463,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>İmrahor İlyas Bey Camii (Stoudios Manastırı — 463)</name>
+        <styleUrl>#cat-katmanli</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans, Osmanlı (463)<br/><b>Semt:</b> Yedikule / Samatya<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#8)<br/><br/>İstanbul&apos;da günümüze ulaşabilmiş en eski tarihli dini yapı (MS 463)! Erken Bizans bazilikasının yeşil mermer sütun sırası ve opus sectile taban kalıntıları açık gökyüzü altında durur.<br/><br/><b>Çekim İpucu:</b> Bahçe kapısı veya parmaklıklardan yıkık bazilikanın üstü açık mermer sütun sırasını ve gökyüzüne açılan tuğla duvarını çekin.<br/><b>Cumartesi / Giriş:</b> Restorasyon/koruma nedeniyle içi genelde kapalı; dış parmaklıklardan gündüz net fotoğraflanır.]]></description>
+        <Point><coordinates>28.928611,40.996111,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Saraylar, Kasırlar &amp; Köşkler (8)</name>
+      <Placemark>
+        <name>Topkapı Sarayı ve Bab-ı Hümayun</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1460–1478)<br/><b>Semt:</b> Sultanahmet / Sarayburnu<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#4)<br/><br/>Fatih Sultan Mehmed&apos;in kurduğu, yaklaşık 400 yıl Osmanlı&apos;nın yönetim merkezi olan dört avlulu saray kompleksi. Babüsselam kapısı, Adalet Kulesi, Harem çinileri ve Bağdat Köşkü fotoğraf açısından çok zengindir.<br/><br/><b>Çekim İpucu:</b> Biletli girişe vaktiniz yoksa Bab-ı Hümayun önünden III. Ahmet Çeşmesi ile birlikte sur kapısını ve ilk avluyu ücretsiz çekebilirsiniz.<br/><b>Cumartesi / Giriş:</b> Cumartesi 09:00–17:30 arası açık (Salı kapalı); 1. avlu ve Bab-ı Hümayun ücretsiz.]]></description>
+        <Point><coordinates>28.983889,41.013056,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>İbrahim Paşa Sarayı (Türk ve İslam Eserleri Müzesi)</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1524)<br/><b>Semt:</b> Sultanahmet Meydanı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#13)<br/><br/>Kanuni&apos;nin sadrazamı Pargalı İbrahim Paşa&apos;nın Hipodrom üzerine kurulan dev vezir sarayı; taş kemerli cephesi bugün Türk ve İslam Eserleri Müzesi olarak kullanılıyor.<br/><br/><b>Çekim İpucu:</b> Hipodrom meydanından sarayın taş cephesiyle önündeki Theodosius Dikilitaşı&apos;nı aynı panoramaya alın.<br/><b>Cumartesi / Giriş:</b> Cumartesi müze 09:00–18:30 açık (biletli); dış cephe meydandan ücretsiz.]]></description>
+        <Point><coordinates>28.974915,41.00628,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Alay Köşkü</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1819)<br/><b>Semt:</b> Alemdar / Gülhane Girişi<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#25)<br/><br/>Padişahların Bab-ı Ali geçit törenlerini izlediği çokgen planlı cihannüma köşk; Cumhuriyet&apos;te edebiyat müzesi ve kütüphaneye dönüştürüldü.<br/><br/><b>Çekim İpucu:</b> Gülhane tramvay durağı köşesinden köşkün sur duvarı üstüne oturan dışa çıkmalı cumbasını gökyüzüyle netleyin.<br/><b>Cumartesi / Giriş:</b> Kütüphane/müze genelde Pazar kapalı, Cumartesi açık (10:00–18:00); dış cephe 7/24.]]></description>
+        <Point><coordinates>28.978333,41.011111,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bab-ı Ali Kapısı (İstanbul Valiliği)</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1844)<br/><b>Semt:</b> Cağaloğlu / Ankara Cad.<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#27)<br/><br/>Osmanlı İmparatorluğu&apos;nun son yüzyılında Sadrazamlık (hükümet) merkezi olan görkemli rokoko kemerli anıtsal kapı; bugün İstanbul Valiliği olarak kullanılıyor.<br/><br/><b>Çekim İpucu:</b> Tam karşısındaki Alay Köşkü köşesinden kemerli taş kapıyı ve üzerindeki tuğra/kitabe çerçevesini simetrik alın.<br/><b>Cumartesi / Giriş:</b> Dış cephe Cumartesi 7/24 ücretsiz fotoğraflanır.]]></description>
+        <Point><coordinates>28.978056,41.011111,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sepetçiler Kasrı</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1592 / 1643)<br/><b>Semt:</b> Sirkeci / Sarayburnu Sahil<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#29)<br/><br/>Deniz surlarının üstüne oturmuş ve Topkapı Sarayı&apos;nın kıyı köşklerinden bugüne eksiksiz ulaşabilmiş tek sahil kasrı; zamanında padişah kayıklarının çıkış noktasıydı.<br/><br/><b>Çekim İpucu:</b> Kennedy Caddesi veya Sarayburnu üst geçidinden tarihi sur kemeriyle kasrın ahşap çıkmalı konsollarını çekin.<br/><b>Cumartesi / Giriş:</b> Dış cephe ve bahçe çevresi 7/24 görüntülenebilir (etkinlik alanı olarak kullanılıyor).]]></description>
+        <Point><coordinates>28.981667,41.016389,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yeni Cami Hünkâr Kasrı</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1663)<br/><b>Semt:</b> Eminönü<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#2)<br/><br/>Padişah ve valide sultanın namaz öncesi dinlenmesi için camiye bitişik taş kemer üstüne kurulan, içi 17. yüzyıl İznik/Kütahya çinileri ve sedef kakmalı kapılarla dolu gizli saray dairesi.<br/><br/><b>Çekim İpucu:</b> Rampa üzerinden yükselen taş kemerli geçişi dışarıdan çekin; içeri açıksa pencere önü çini panolarını kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Dönemsel İTO sergileriyle açık (Cumartesi genelde 09:00–17:00 açık, ücretsiz); kapalıysa dış rampa kemeri 7/24 çekilir.]]></description>
+        <Point><coordinates>28.972777,41.016893,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Tekfur Sarayı Müzesi (Blakhernai Sarayı)</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı, Cumhuriyet (12.–14. yy)<br/><b>Semt:</b> Edirnekapı / Ayvansaray<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#15)<br/><br/>İstanbul&apos;da günümüze duvarları ayakta ulaşabilen tek Bizans sarayı! Osmanlı döneminde çini/cam atölyesi (Tekfur çinileri) ve kaşıkçı elması hikâyesine sahne oldu; bugün çini müzesi.<br/><br/><b>Çekim İpucu:</b> Kara surlarının hemen dibinden kırmızı tuğla-beyaz taş satranç desenli batı cephesini güneşin yatık ışığında çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi müze açık (09:00–17:00/18:00, İBB biletli); dış avlu/sur etrafı çok net görülür.]]></description>
+        <Point><coordinates>28.940278,41.033889,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bukoleon Sarayı Kalıntıları</name>
+        <styleUrl>#cat-saray</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans (5.–9. yy)<br/><b>Semt:</b> Cankurtaran / Kennedy Cad.<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#2)<br/><br/>Bizans imparatorlarının Marmara kıyısındaki sahil sarayı. Mermer çerçeveli üçlü imparatorluk pencereleri ve aslanlı rıhtım duvarı yüzyıllardır ayakta.<br/><br/><b>Çekim İpucu:</b> Kennedy Caddesi sahil şeridinden deniz surları boyunca yükselen mermer çerçeveli Bizans saray pencerelerini çekin (restorasyon iskelesi durumunu dışarıdan kontrol edin).<br/><b>Cumartesi / Giriş:</b> Sahil yolu üzerinden dışarıdan 7/24 görülür (ücretsiz).]]></description>
+        <Point><coordinates>28.975556,41.0025,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Sarnıçlar &amp; Su Kemerleri (8)</name>
+      <Placemark>
+        <name>Yerebatan Sarnıcı</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans (532)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#7)<br/><br/>Justinianos&apos;un Büyük Saray&apos;a su sağlamak için inşa ettirdiği 336 mermer sütunlu dev yeraltı sarnıcı. Devşirme Roma sütun başlıkları arasında ünlü ters ve yan Medusa başları bulunur.<br/><br/><b>Çekim İpucu:</b> Tripodsuz düşük ışıkta yüksek ISO ve f/2.8 civarı açık diyafram kullanın; suya vuran loş sütun yansımalarını ve Medusa kaidelerini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–22:00); biletli giriş.]]></description>
+        <Point><coordinates>28.977778,41.008056,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Şerefiye Sarnıcı (Theodosius Sarnıcı)</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (428–443)<br/><b>Semt:</b> Binbirdirek<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#16)<br/><br/>II. Theodosius döneminde yapılan ~1600 yıllık 32 mermer sütunlu sarnıç; Piyer Loti Caddesi&apos;ndeki giriş duvarı ise 19. yüzyıl Osmanlı ekidir.<br/><br/><b>Çekim İpucu:</b> İçeride her saat başı yapılan 360 derece projection mapping gösterisinde ışıkla boyanan Korint başlıklarını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–19:00); İBB biletli giriş.]]></description>
+        <Point><coordinates>28.972395,41.007415,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Binbirdirek Sarnıcı (Philoxenos)</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans (4. yy)<br/><b>Semt:</b> Binbirdirek<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#17)<br/><br/>İstanbul&apos;un Yerebatan&apos;dan sonraki en büyük ikinci kapalı sarnıcı. 224 sütunu üst üste bindirilmiş çift sütunlardan oluşur ve zemin kurudur.<br/><br/><b>Çekim İpucu:</b> Çift katlı ince uzun sütunların yarattığı perspektif koridorunu dikey kadrajla fotoğraflayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık; özel işletme biletli.]]></description>
+        <Point><coordinates>28.974417,41.007606,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nakkaş Sarnıcı</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans (5.–6. yy)<br/><b>Semt:</b> Sultanahmet / Nakilbent Sk.<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#18)<br/><br/>Hipodrom&apos;un hemen altında yer alan ve bugün bir halı mağazasının bodrumunda ücretsiz gezilebilen 6. yüzyıl Bizans sarnıcı.<br/><br/><b>Çekim İpucu:</b> Turist kalabalığından uzak gizli bir Bizans tonozu çekmek için mağaza içine girip alt kata inin (giriş serbest).<br/><b>Cumartesi / Giriş:</b> Cumartesi mağaza saatlerinde (yaklaşık 09:30–18:30) ücretsiz görülebilir.]]></description>
+        <Point><coordinates>28.975153,41.004102,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bozdoğan Kemeri (Valens Su Kemeri)</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans, Osmanlı (368–378)<br/><b>Semt:</b> Saraçhane / Unkapanı<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#24)<br/><br/>İmparator Valens&apos;in 4. yüzyılda tamamladığı, 971 metrelik iki katlı Roma su kemeri; hem Bizans hem Osmanlı döneminde aktif kullanılıp onarılmış yaşayan altyapı anıtıdır.<br/><br/><b>Çekim İpucu:</b> Atatürk Bulvarı üzerindeki park alanından veya Fatih Anıt Parkı tarafından kemer ayaklarının altından geçen trafiği uzun pozlama/geniş açıyla çekin.<br/><b>Cumartesi / Giriş:</b> Açık alan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.961098,41.012897,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pantokrator (Unkapanı) Sarnıcı</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans (12. yy)<br/><b>Semt:</b> Zeyrek / Atatürk Bulvarı<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#28)<br/><br/>Pantokrator Manastırı&apos;na su sağlayan ve bugün Atatürk Bulvarı&apos;nın hemen kenarında yoldan direkt görülebilen tuğla tonozlu ve nişli Bizans açık sarnıç duvarı.<br/><br/><b>Çekim İpucu:</b> Atatürk Bulvarı kaldırımından tuğla kemerli yüksek duvar nişlerini ve üstündeki ahşap Zeyrek evlerini tek karede yakalayın.<br/><b>Cumartesi / Giriş:</b> Cadde üzerinden dışarıdan 7/24 ücretsiz görüntülenir.]]></description>
+        <Point><coordinates>28.958146,41.019078,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aspar Sarnıcı (Çukurbostan)</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (459)<br/><b>Semt:</b> Sultan Selim / Çarşamba<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#4)<br/><br/>Doğu Roma&apos;nın üç dev açık hava su sarnıcından biri (152x152 m). Yüksek tuğla-taş almaşık sur duvarları Osmanlı döneminde bostan, bugün ise mahalle parkı ve spor alanı olarak yaşıyor.<br/><br/><b>Çekim İpucu:</b> Sarnıç kenarındaki yürüyüş yolundan devasa tuğla katmanlı duvarları yukarıdan veya iç parktan açıyla çekin.<br/><b>Cumartesi / Giriş:</b> Açık park alanı, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.950133,41.025575,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aetios Sarnıcı (Karagümrük)</name>
+        <styleUrl>#cat-sarnic</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Cumhuriyet (421)<br/><b>Semt:</b> Karagümrük<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#20)<br/><br/>5. yüzyılda yapılmış dev açık Bizans su sarnıcı; Bizans ve Osmanlı&apos;da bostan olan çukuru Cumhuriyet döneminde Karagümrük Vefa Stadı&apos;na dönüştürülmüştür.<br/><br/><b>Çekim İpucu:</b> Fevzipaşa Caddesi tarafından 1600 yıllık yüksek Roma/Bizans tuğla istinat duvarının modern sokakla temasını çekin.<br/><b>Cumartesi / Giriş:</b> Dış duvarlar 7/24 ücretsiz görülür.]]></description>
+        <Point><coordinates>28.939167,41.027778,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Çeşmeler, Sebiller &amp; Hamamlar (13)</name>
+      <Placemark>
+        <name>III. Ahmet Çeşmesi</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1728)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#6)<br/><br/>Lale Devri barok/rokoko üslubunun en süslü meydan çeşmesi. Dört köşesindeki sebilleri, mermer mukarnasları ve altın yaldızlı hat kuşaklarıyla detay fotoğrafçılığı için altın madeni.<br/><br/><b>Çekim İpucu:</b> Sabah ışığı doğu ve güney cepheyi vururken geniş açıyla Bab-ı Hümayun&apos;u arkaya alın; ardından kabartma çiçek vazolarını makro çekin.<br/><b>Cumartesi / Giriş:</b> Dış mekân, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.981111,41.008333,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Alman Çeşmesi</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1900)<br/><b>Semt:</b> Sultanahmet Meydanı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#9)<br/><br/>Alman İmparatoru II. Wilhelm&apos;in İstanbul ziyareti anısına Neo-Bizans tarzında Almanya&apos;da üretilip Hipodrom&apos;un kuzey ucuna monte edilen altın mozaik kubbeli anıt çeşme.<br/><br/><b>Çekim İpucu:</b> Kubbenin içindeki altın mozaik madalyonları simetrik yukarı açıdan (worm-eye view) çekin; sabah erken saatte kalabalık azken tam formunu yakalayın.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.9767,41.0071,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ayasofya Hürrem Sultan Hamamı</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1556)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#15)<br/><br/>Mimar Sinan&apos;ın Kanuni&apos;nin eşi Hürrem Sultan adına eski Zeuxippus Hamamları yakınında inşa ettiği çifte hamam; simetrik kubbe dizilimi ve almaşık duvar işçiliğiyle öne çıkar.<br/><br/><b>Çekim İpucu:</b> Ayasofya ile Sultanahmet arasındaki yürüyüş parkından simetrik revak girişini ve ardışık kurşun kubbelerini çekin.<br/><b>Cumartesi / Giriş:</b> Dış cephe ücretsiz; içi aktif lüks hamam olarak hizmet verir.]]></description>
+        <Point><coordinates>28.979145,41.007195,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Cağaloğlu Hamamı</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1741)<br/><b>Semt:</b> Cağaloğlu<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#28)<br/><br/>I. Mahmud döneminde Barok üslupla inşa edilen İstanbul&apos;un son büyük çifte hamamı; mermer sütunlu soğukluk kubbesi çok fotojeniktir.<br/><br/><b>Çekim İpucu:</b> Giriş sokağından yüksek taş cephesini ve barok kapı kemerini çekin; içerisi aktif hamam.<br/><b>Cumartesi / Giriş:</b> Dış cephe ücretsiz; hamam kısmı ücretli ve randevulu.]]></description>
+        <Point><coordinates>28.975642,41.010691,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>I. Abdülhamid Türbesi ve Sebili</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1780)<br/><b>Semt:</b> Bahçekapı / Hamidiye<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#34)<br/><br/>Barok dönem külliye yapısının zarif köşe sebili ve yüksek kubbeli türbesi; İş Bankası Müzesi&apos;nin hemen karşısındaki sokakta gömülü bir mücevherdir.<br/><br/><b>Çekim İpucu:</b> Köşedeki oymalı mermer şebekeli sebili yakın çekimde, türbe kubbesini arka planda tutun.<br/><b>Cumartesi / Giriş:</b> Dış cephe 7/24 ücretsiz; türbe gündüz açık.]]></description>
+        <Point><coordinates>28.975034,41.015161,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>II. Mahmud Türbesi &amp; Cevri Kalfa Sıbyan Mektebi</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1819 / 1840)<br/><b>Semt:</b> Çemberlitaş / Divanyolu<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#35)<br/><br/>Divanyolu üzerinde beyaz mermer Ampir üsluptaki sekizgen II. Mahmud Türbesi (son Osmanlı padişahlarından ikisi de buradadır) ve yanında Cevri Kalfa&apos;nın yaptırdığı sıbyan mektebi.<br/><br/><b>Çekim İpucu:</b> Divanyolu tramvay hattı üzerinden beyaz mermer ampir sütunlu girişi ve haziredeki işlemeli mezar taşlarını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi bahçe/hazire ve dış cephe gündüz ücretsiz açık.]]></description>
+        <Point><coordinates>28.972592,41.008481,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Çemberlitaş Hamamı</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1584)<br/><b>Semt:</b> Çemberlitaş<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#13)<br/><br/>Nurbanu Sultan&apos;ın Mimar Sinan&apos;a yaptırdığı çifte hamam; hemen yanındaki Divanyolu kotundan daha alçakta kalan kubbeleri şehir zemininin yüzyıllar içinde nasıl yükseldiğini gösterir.<br/><br/><b>Çekim İpucu:</b> Vezirhan Caddesi köşesinden hamamın giriş kapısını ve zemin kotundan aşağıdaki büyük kubbe dizilimini çekin.<br/><b>Cumartesi / Giriş:</b> Dış cephe ücretsiz; içerisi aktif hamam.]]></description>
+        <Point><coordinates>28.971624,41.008542,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mimar Sinan Türbesi &amp; Süleymaniye Hamamı</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1588)<br/><b>Semt:</b> Süleymaniye<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#20)<br/><br/>Koca Sinan&apos;ın kendi yaptığı sade açık türbesi, külliyenin kuzey köşesinde yer alır; köşedeki zarif sebili ve hemen alt sokağındaki Süleymaniye Hamamı ile bütünlük taşır.<br/><br/><b>Çekim İpucu:</b> Üçgen duvarın köşesindeki kubbeli beyaz sebili ve yan duvarı aşan küçük türbeyi Süleymaniye minareleriyle birlikte kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Türbe dışarıdan 7/24 görülür, avlu gündüz açık.]]></description>
+        <Point><coordinates>28.963944,41.017236,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Recai Mehmed Efendi Sıbyan Mektebi ve Sebili</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1775)<br/><b>Semt:</b> Vefa<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#22)<br/><br/>Rokoko üslubunun İstanbul&apos;daki en zarif taş işlerinden biri: altında yuvarlak mermer sebil-çeşme, üstünde taş konsollu bir ilkokul sınıfı yer alır.<br/><br/><b>Çekim İpucu:</b> Vefa Bozacısı&apos;nın hemen ilerisinde sokak köşesindeki dairesel sebil penceresi ile üst kat çıkmasını aynı karede yakalayın.<br/><b>Cumartesi / Giriş:</b> Dış cephe Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.958418,41.015324,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Zeyrek Çinili Hamam ve Müzesi</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı, Cumhuriyet (1530–1540)<br/><b>Semt:</b> Zeyrek / İtfaiye Cad.<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#27)<br/><br/>Barbaros Hayreddin Paşa&apos;nın Mimar Sinan&apos;a yaptırdığı hamam; restorasyonda altından Bizans sarnıcı çıktı ve duvarlarında özel mavi-beyaz İznik çinisi izleri ile yeni müze kuruldu.<br/><br/><b>Çekim İpucu:</b> Dışarıdaki taş-tuğla kubbe dizilimini ve müze bölümündeki çini sergisi ile alt kattaki sarnıç kalıntısını çekin.<br/><b>Cumartesi / Giriş:</b> Müze Cumartesi 10:00–18:00 açık (biletli); hamam bölümü rezervasyonlu.]]></description>
+        <Point><coordinates>28.956528,41.018016,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Azapkapı Saliha Sultan Çeşmesi ve Sebili</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1732)<br/><b>Semt:</b> Azapkapı / Karaköy<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#2)<br/><br/>Lale Devri mimarisinin III. Ahmet Çeşmesi ile yarışan şaheseri; barok istiridye kabuğu kabartmaları, laleleri ve dairesel sebiliyle Azapkapı&apos;nın incisi.<br/><br/><b>Çekim İpucu:</b> Geniş açı kullanarak hemen arkasındaki Sokullu Camii ve Galata Kulesi ile dikey bir katman fotoğrafı oluşturun.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.96862,41.025397,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bereketzade Çeşmesi</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1732)<br/><b>Semt:</b> Galata Kulesi Meydanı<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#11)<br/><br/>I. Mahmud&apos;un annesi Saliha Sultan için Lale Devri&apos;nde yaptırdığı, kule meydanının tam köşesinde duran zengin mermer çiçek kabartmalı meydan çeşmesi.<br/><br/><b>Çekim İpucu:</b> Çeşmenin vazo içindeki üzüm ve meyve kabartmalarını yakın çekimde, arkasına ise Galata Kulesi taş gövdesini bokeh yapın.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.974167,41.025833,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Tophane Çeşmesi (I. Mahmud Çeşmesi)</name>
+        <styleUrl>#cat-cesme</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1732)<br/><b>Semt:</b> Tophane Meydanı<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#23)<br/><br/>İstanbul&apos;un III. Ahmet&apos;ten sonraki en büyük meydan çeşmesi; geniş saçaklı çatısı, barok kabartma meyve sepetleri ve vazolarıyla Rokoko taş işçiliğinin şaheseri.<br/><br/><b>Çekim İpucu:</b> Kılıç Ali Paşa Camii avlusundan veya meydandan çeşmenin gökyüzüne açılan süslü mermer cephesini çekin.<br/><b>Cumartesi / Giriş:</b> Açık meydan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.981205,41.026701,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Camiler &amp; Külliyeler (20)</name>
+      <Placemark>
+        <name>Ayasofya-i Kebîr Câmi-i Şerîfi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (537 / 1453)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#2)<br/><br/>İmparator I. Justinianos tarafından 537&apos;de tamamlanan yapı, devasa pandantifli kubbesiyle Bizans mimarisinin zirvesi ve 1453 sonrası Osmanlı&apos;nın baş mabedidir; iki imparatorluk katmanını tek mekânda taşır.<br/><br/><b>Çekim İpucu:</b> Sabah 09:00 civarı Sultanahmet parkı havuz yansımasından dış cepheyi, üst galeri biletli girişinden ise Deesis mozaiği ile kubbe hattını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık; turistler için üst galeri ücretli, namaz vakitlerinde alt kat ziyaretçiye kapanır.]]></description>
+        <Point><coordinates>28.98,41.008333,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sultanahmet Camii (Mavi Cami)</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1609–1617)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#3)<br/><br/>Sedefkâr Mehmed Ağa&apos;nın 6 minareli başyapıtı, içindeki 20 binden fazla İznik çinisi nedeniyle dünyada Blue Mosque olarak bilinir. Kademeli yarım kubbeleriyle klasik Osmanlı silüetinin simgesidir.<br/><br/><b>Çekim İpucu:</b> En iyi dış açı Ayasofya önündeki havuzun güney ucundan veya Arasta/İshakpaşa yokuşundan 6 minareyi tam kadraja alan açıdır.<br/><b>Cumartesi / Giriş:</b> Cumartesi ücretsiz açık; namaz saatlerinden 30 dk önce ve namaz süresince turistik giriş durur.]]></description>
+        <Point><coordinates>28.976944,41.005278,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Zeynep Sultan Camii &amp; I. Abdülhamid Çeşmesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1769)<br/><b>Semt:</b> Alemdar Cad.<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#26)<br/><br/>Osmanlı Barok üslubunda Bizans tuğla-taş almaşık duvar tekniğini kullanan nadir camilerden biri; tramvay yolunun hemen kenarında Gülhane&apos;ye bakar.<br/><br/><b>Çekim İpucu:</b> Kırmızı tuğla-beyaz taş almaşık duvar dokusunu yanından geçen tarihi tramvayla hareket bluru vererek çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet ve ziyarete açık (ücretsiz).]]></description>
+        <Point><coordinates>28.978401,41.010077,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yeni Cami (Valide Sultan Camii)</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1597–1665)<br/><b>Semt:</b> Eminönü<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#1)<br/><br/>Safiye Sultan&apos;ın başlatıp Turhan Hatice Sultan&apos;ın 66 yıl sonra tamamlattığı Eminönü kıyısının simge selatin camii; piramidal kubbe yükselişi İstanbul&apos;un en dengeli silüetlerindendir.<br/><br/><b>Çekim İpucu:</b> Galata Köprüsü üzerinden Haliç suyu ve vapurlarla birlikte tam cepheyi veya meydandaki güvercinlerle alt avlu kemerlerini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet ve ziyarete açık (ücretsiz).]]></description>
+        <Point><coordinates>28.972222,41.016944,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rüstem Paşa Camii</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1561)<br/><b>Semt:</b> Tahtakale<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#4)<br/><br/>Mimar Sinan&apos;ın dükkânların üst katına yerleştirdiği cami; dışarıdan sade görünse de içi İstanbul&apos;daki en yoğun ve en parlak kırmızı mercanlı İznik çinileriyle kaplıdır.<br/><br/><b>Çekim İpucu:</b> Hasırcılar Caddesi&apos;ndeki gizli taş merdivenlerden yukarı çıkın; içeride sütunlardaki farklı lale ve karanfil çini desenlerini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde ücretsiz açık.]]></description>
+        <Point><coordinates>28.968611,41.0175,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nuruosmaniye Camii ve Külliyesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1748–1755)<br/><b>Semt:</b> Çemberlitaş<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#11)<br/><br/>Osmanlı mimarisinde Barok üslubun ilk anıtsal temsilcisi; at nalı planlı yarı dairesel iç avlusu ve devasa tek kubbesi klasik dönem camilerinden tamamen ayrılır.<br/><br/><b>Çekim İpucu:</b> At nalı avlusunun tam ortasından dışbükey mermer revakları ya da minare dibindeki barok kapı süslemelerini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde ücretsiz açık.]]></description>
+        <Point><coordinates>28.970278,41.010278,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Çorlulu Ali Paşa Medresesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1709)<br/><b>Semt:</b> Çemberlitaş / Divanyolu<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#14)<br/><br/>Divanyolu üzerinde 18. yüzyıl başına ait çok iyi korunmuş külliye; medrese odaları ve kemerli avlusu bugün geleneksel çay bahçesi olarak yaşanır bir mekân sunar.<br/><br/><b>Çekim İpucu:</b> Taş avlunun kemerleri altından sarkan geleneksel lambaları ve ortadaki şadırvanı kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi gün boyu avluya giriş ücretsiz.]]></description>
+        <Point><coordinates>28.968448,41.009071,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Beyazıt Camii &amp; Meydanı</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1501–1506)<br/><b>Semt:</b> Beyazıt<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#15)<br/><br/>İstanbul&apos;da Fatih&apos;ten sonra yapılan ve günümüze özgün haliyle ulaşan en eski selatin camii; geniş mermer şadırvan avlusu ve porfir/yeşil granit sütunlarıyla klasik döneme geçişi simgeler.<br/><br/><b>Çekim İpucu:</b> Şadırvan avlusundaki farklı renkteki dev antik sütunları ve avlu ortasındaki servi/şadırvan dengesini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet ve ziyarete açık (ücretsiz).]]></description>
+        <Point><coordinates>28.965278,41.010278,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Süleymaniye Camii ve Külliyesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1550–1557)<br/><b>Semt:</b> Süleymaniye<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#19)<br/><br/>Mimar Sinan&apos;ın kalfalık eseri ve İstanbul silüetinin tacı; medreseleri, darüşşifası, imareti ve Haliç&apos;e bakan dış avlusuyla şehrin en büyük külliye kompozisyonu.<br/><br/><b>Çekim İpucu:</b> Haliç&apos;e bakan arka bahçe terasından Galata Kulesi + Haliç manzarasını çekin; içeride 4 fil ayağı ve mihrap vitraylarını kaçırmayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde ücretsiz açık.]]></description>
+        <Point><coordinates>28.963889,41.016111,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Şehzade Camii &amp; Damat İbrahim Paşa Sebili</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1543–1548)<br/><b>Semt:</b> Şehzadebaşı<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#25)<br/><br/>Mimar Sinan&apos;ın erken yaşta ölen Şehzade Mehmed adına yaptığı ve &apos;çıraklık eserim&apos; dediği dört yarım kubbeli simetrik cami; köşesindeki Barok sebil ve kabartmalı minareleri eşsizdir.<br/><br/><b>Çekim İpucu:</b> Diğer Osmanlı camilerinde pek görülmeyen kabartma geometrik taş işlemeli minare gövdelerini yakın çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde ücretsiz açık.]]></description>
+        <Point><coordinates>28.957222,41.013889,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fatih Camii ve Külliyesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1463–1470 / 1771)<br/><b>Semt:</b> Fatih<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#2)<br/><br/>Fatih Sultan Mehmed&apos;in Bizans Havariyun Kilisesi yerine yaptırdığı külliye; 1766 depreminden sonra III. Mustafa tarafından barok dokunuşlarla yeniden inşa edildi ve Fatih&apos;in türbesi buradadır.<br/><br/><b>Çekim İpucu:</b> Simetrik medrese avlularının (Sahn-ı Seman) kemerlerini ve caminin muazzam mermer iç avlusunu çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde ücretsiz açık.]]></description>
+        <Point><coordinates>28.949722,41.019722,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yavuz Sultan Selim Camii</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1522)<br/><b>Semt:</b> Çarşamba / Fatih<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#3)<br/><br/>İstanbul&apos;un 5. tepesinde Haliç&apos;e hâkim tek kubbeli klasik dönem başyapıtı; avlusunun hemen arkasındaki teras şehrin en sakin Haliç panoramalarından birini sunar.<br/><br/><b>Çekim İpucu:</b> Avludan caminin devasa tek kubbesini ve arka terastan Haliç ile Fener-Balat çatılarının panoramasını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (ücretsiz).]]></description>
+        <Point><coordinates>28.951456,41.026633,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mihrimah Sultan Camii (Edirnekapı)</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1562–1565)<br/><b>Semt:</b> Edirnekapı<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#17)<br/><br/>Mimar Sinan&apos;ın Kanuni&apos;nin kızı için 6. tepenin zirvesine yaptığı, 161 penceresiyle İstanbul&apos;un en aydınlık ve hafif duvarlı camisi.<br/><br/><b>Çekim İpucu:</b> İçerideki pencere boşluklarından süzülen gün ışığını ve köşe kemerlerindeki mühendislik hafifliğini geniş açıyla çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı ücretsiz açık.]]></description>
+        <Point><coordinates>28.935809,41.029357,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Azapkapı Sokullu Mehmet Paşa Camii</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1577)<br/><b>Semt:</b> Azapkapı<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#3)<br/><br/>Mimar Sinan&apos;ın 80&apos;li yaşlarında deniz kıyısındaki kum zemine ahşap kazıklar çakarak ve alt katını tonozlu depo yaparak yükselttiği 8 dayaklı muazzam cami.<br/><br/><b>Çekim İpucu:</b> Altındaki taş tonozlu kemer kaidesini ve Haliç Metro Köprüsü ile yan yana minare açısını yakalayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet saatleri dışı ücretsiz açık.]]></description>
+        <Point><coordinates>28.968651,41.02507,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kılıç Ali Paşa Camii &amp; Hamamı</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1580)<br/><b>Semt:</b> Tophane<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#24)<br/><br/>Mimar Sinan&apos;ın Kaptan-ı Derya Kılıç Ali Paşa için Ayasofya planından esinlenerek deniz dolgusu üstüne kurduğu cami, medrese ve hamam külliyesi.<br/><br/><b>Çekim İpucu:</b> Kılıç Ali Paşa Hamamı&apos;nın dev kubbeli taş kütlesiyle caminin iki yan galerili taş cephesini akşamüstü ışığında çekin.<br/><b>Cumartesi / Giriş:</b> Cami Cumartesi ibadet dışı ücretsiz açık; hamam aktif lüks hamam.]]></description>
+        <Point><coordinates>28.980833,41.026389,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nusretiye Camii &amp; Tophane-i Âmire</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1826 / 15.–19. yy)<br/><b>Semt:</b> Tophane<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#25)<br/><br/>Krikor Balyan&apos;ın Ampir üslupta yaptığı zarif, ince uzun minareli Nusretiye Camii ve hemen arkasındaki 5 kubbeli 15.–19. yüzyıl top dökümhanesi Tophane-i Âmire.<br/><br/><b>Çekim İpucu:</b> Galataport rıhtımından Nusretiye&apos;nin ince minarelerini ve taş merdivenli Ampir girişini çekin.<br/><b>Cumartesi / Giriş:</b> Cami Cumartesi açık (ücretsiz); Tophane-i Âmire sergi varsa 10:00–18:00.]]></description>
+        <Point><coordinates>28.983056,41.027222,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kadırga Sokullu Mehmet Paşa Camii</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1571)<br/><b>Semt:</b> Kadırga<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#3)<br/><br/>Mimar Sinan&apos;ın altıgen destek sistemini kusursuz uyguladığı başyapıtlardan biri; mihrabı boydan boya kaplayan İznik çinileri içinde Hacerülesved parçaları yer alır.<br/><br/><b>Çekim İpucu:</b> Eğimli sokaktan merdivenli avlu girişini ve içeride mihrap duvarındaki mavi-lacivert İznik çinilerini mutlaka fotoğraflayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı ücretsiz açık.]]></description>
+        <Point><coordinates>28.972222,41.004722,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Lâleli Camii &amp; Koca Ragıp Paşa Kütüphanesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1760–1764)<br/><b>Semt:</b> Laleli / Ordu Cad.<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#4)<br/><br/>Yüksek bir taş mahzen (bugün çarşı) üzerine oturtulmuş Osmanlı Barok başyapıtı ve hemen yanında aynı dönem barok taş mimarili Koca Ragıp Paşa Kütüphanesi.<br/><br/><b>Çekim İpucu:</b> Ordu Caddesi&apos;nden caminin rampa girişini, barok pencerelerini ve köşedeki külliye sebilini kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi cami ücretsiz açık.]]></description>
+        <Point><coordinates>28.956667,41.01,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pertevniyal Valide Sultan Camii</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1871)<br/><b>Semt:</b> Aksaray<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#5)<br/><br/>Sarkis Balyan&apos;ın Gotik, Hint, Mağribi ve Osmanlı motiflerini harmanladığı eklektik geç Osmanlı şaheseri; yüksek taş oymaları dantel gibidir.<br/><br/><b>Çekim İpucu:</b> Aksaray meydanından gül pencereyi andıran dantel taş oymalı üst cepheyi ve yüksek pencereleri yakınlaştırın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ücretsiz açık.]]></description>
+        <Point><coordinates>28.953056,41.01,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hekimoğlu Ali Paşa Külliyesi ve Çeşmesi</name>
+        <styleUrl>#cat-cami</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1734)<br/><b>Semt:</b> Kocamustafapaşa / Cerrahpaşa<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#6)<br/><br/>Lale Devri&apos;nden Klasik üsluba son dönüş; yüksek bahçe duvarının köşesindeki ünlü mermer meydan çeşmesi ve içindeki Tekfur Sarayı çinileri çok değerlidir.<br/><br/><b>Çekim İpucu:</b> Köşedeki zarif kubbeli meydan çeşmesini ve caminin kırmızı-beyaz taş kemerlerini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (ücretsiz).]]></description>
+        <Point><coordinates>28.935,41.006111,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Kiliseler, Manastırlar &amp; Sinagoglar (19)</name>
+      <Placemark>
+        <name>Aya İrini Kilisesi</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (532 (4.–6. yy))<br/><b>Semt:</b> Topkapı 1. Avlu<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#5)<br/><br/>İstanbul&apos;un camiye çevrilmemiş en eski Doğu Roma kilisesi ve Bizans&apos;ın ilk patriklik katedrali. Osmanlı döneminde Cebehane (silah deposu) ve ilk müze olarak kullanıldığı için iki dönemin izini taşır.<br/><br/><b>Çekim İpucu:</b> Topkapı 1. Avlu içinden dış tuğla apsisi ücretsiz çekilir; içerideki sade taş atmosfer ve apsis haçı yüksek dinamik aralık ister.<br/><b>Cumartesi / Giriş:</b> Cumartesi Topkapı 1. Avlu dış cephe ücretsiz; iç giriş Topkapı biletiyle açık.]]></description>
+        <Point><coordinates>28.981111,41.009722,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vefa Kilise Camii (Hagios Theodoros)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (11.–14. yy)<br/><b>Semt:</b> Vefa<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#21)<br/><br/>11.–14. yüzyıl Bizans kilisesi (dış narteksteki üç yüksek kubbesi İstanbul&apos;daki en estetik geç Bizans cephelerinden biridir); fetihten sonra Molla Gürani tarafından camiye çevrildi.<br/><br/><b>Çekim İpucu:</b> Batı cephesindeki üçüz kubbeyi ve kırmızı-beyaz taş tuğla işçiliğini Vefa sokaklarının dar perspektifinden çekin.<br/><b>Cumartesi / Giriş:</b> Restorasyon durumuna göre iç giriş değişebilir; dış cephe 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.96033,41.016265,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kalenderhane Camii (Theotokos Kyriotissa)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans, Osmanlı (6.–12. yy)<br/><b>Semt:</b> Vezneciler / Şehzadebaşı<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#23)<br/><br/>Altında 4.–6. yüzyıl Roma hamamı kalıntıları, duvarlarında ise 12. yüzyıl Bizans kilisesi mermer kaplamaları barındıran, 18. yüzyılda camiye çevrilmiş eşsiz çok katmanlı yapı.<br/><br/><b>Çekim İpucu:</b> Bozdoğan Kemeri&apos;ne bakan arka bahçeden Roma duvar kalıntılarıyla Bizans tuğla apsisini ve kemeri tek kareye sığdırın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet saatleri dışında açık (ücretsiz); dış cephe 7/24.]]></description>
+        <Point><coordinates>28.960278,41.013056,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Zeyrek Camii (Pantokrator Manastırı)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (1118–1136)<br/><b>Semt:</b> Zeyrek<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#26)<br/><br/>Ayasofya&apos;dan sonra İstanbul&apos;da ayakta kalan en büyük Bizans dini yapısı. Bitişik 3 kiliseden oluşan Pantokrator Manastırı&apos;nın kırmızı tuğla apsisi Haliç sırtlarına hâkimdir.<br/><br/><b>Çekim İpucu:</b> İtfaiye Caddesi tarafından ya da önündeki teras bahçeden tuğla apsis cephesini ve karşıdaki Galata-Süleymaniye silüetini kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı açık (ücretsiz); dış teras her zaman açık.]]></description>
+        <Point><coordinates>28.957222,41.019722,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fethiye Camii ve Müzesi (Pammakaristos)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (12.–14. yy)<br/><b>Semt:</b> Çarşamba / Fatih<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#5)<br/><br/>1455–1587 arası Rum Patrikhanesi olan Pammakaristos Manastırı&apos;nın yan şapeli (parekklesion), İstanbul&apos;daki Kariye&apos;den sonraki en zengin geç Bizans mozaik koleksiyonuna sahiptir.<br/><br/><b>Çekim İpucu:</b> Güney cephesindeki süslü Bizans tuğla kemer ve niş süslemelerini mutlaka dışarıdan çekin.<br/><b>Cumartesi / Giriş:</b> Müze kanadı (parekklesion) dönemsel/restorasyon durumuna göre değişir; cami ve dış cephe Cumartesi açık.]]></description>
+        <Point><coordinates>28.946407,41.029076,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gül Camii (Azize Theodosia Kilisesi)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (11.–12. yy)<br/><b>Semt:</b> Cibali / Ayakapı<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#6)<br/><br/>Yüksek taş bir bodrum/subasman üzerine oturan dev haç planlı Bizans kilisesi; fetihten sonra tersane ambarı ve ardından camiye çevrildi.<br/><br/><b>Çekim İpucu:</b> Yüksek taş kaidesi üzerindeki devasa tuğla duvarları ve apsis pencerelerini dar sokak kotundan dikey alın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde açık (ücretsiz).]]></description>
+        <Point><coordinates>28.956381,41.026766,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Moğolların Meryemi Kilisesi (Kanlı Kilise)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (1281)<br/><b>Semt:</b> Fener<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#8)<br/><br/>Bizans&apos;tan günümüze hiç camiye çevrilmeden kesintisiz kilise olarak kalabilmiş İstanbul&apos;daki tek kilise; Fatih Sultan Mehmed&apos;in fermanıyla Hristiyan cemaate bırakılmıştır.<br/><br/><b>Çekim İpucu:</b> Kırmızı sıvalı duvarını ve avluyu saran yüksek taş duvarları Kırmızı Mektep yokuşunun hemen altından yakalayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi dış cephe açık; kapı zili/görevli izniyle avlu ve iç kısım gündüz ziyaret edilebiliyor.]]></description>
+        <Point><coordinates>28.949027,41.029601,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fener Rum Patrikhanesi &amp; Aya Yorgi Kilisesi</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1601 / 1720)<br/><b>Semt:</b> Fener<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#9)<br/><br/>1601&apos;den beri Ortodoks Patrikhanesi&apos;nin merkezi; dışarıdan mütevazı ama içindeki altın yaldızlı ikona duvarı ve 5. yüzyıldan kalma patrik tahtı ile tarihi bir odak.<br/><br/><b>Çekim İpucu:</b> Kilise içindeki yüksek ahşap/altın ikonostasisi ve bahçedeki mühürlü Kinotita (Orta) Kapısını kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi ~08:30–16:00 arası ücretsiz ziyarete açık (güvenlik kontrolü var).]]></description>
+        <Point><coordinates>28.951667,41.029167,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bulgar Sveti Stefan Kilisesi (Demir Kilise)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1898)<br/><b>Semt:</b> Balat Sahil<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#10)<br/><br/>Tamamı 500 ton prefabrik dökme demirden Viyana&apos;da üretilip gemilerle Haliç kıyısına getirilen ve dünyada ayakta kalan tek dökme demir Ortodoks kilisesi.<br/><br/><b>Çekim İpucu:</b> Altın yaldızlı detaylarla süslü beyaz-krem dökme demir dış cepheyi sabah ışığı Haliç&apos;ten vururken sahil parkından çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ~09:00–17:00 arası ücretsiz açık.]]></description>
+        <Point><coordinates>28.9497,41.0318,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ahrida Sinagogu</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (1430 (15. yy))<br/><b>Semt:</b> Balat<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#12)<br/><br/>Fetihten önce Romanyot Yahudileri tarafından kurulan İstanbul&apos;un en eski sinagoglarından biri; Nuh&apos;un Gemisi veya kadırga pruvası biçimindeki Teva kürsüsü dünyaca ünlüdür.<br/><br/><b>Çekim İpucu:</b> Dışarıdan taş duvarlı sokağı ve kapı kemeri çekilebilir; iç mekan randevuya bağlıdır.<br/><b>Cumartesi / Giriş:</b> Cumartesi Şabat günü olduğu için ziyarete kapalı — sadece dış sokak cephesi çekilebilir.]]></description>
+        <Point><coordinates>28.945556,41.032778,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yanbol Sinagogu</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (15.–18. yy)<br/><b>Semt:</b> Balat<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#13)<br/><br/>Bulgaristan Yanbol&apos;dan göç eden Sefarad Yahudilerinin Balat&apos;ta koruduğu, ahşap tavan süslemeli tarihi sinagog.<br/><br/><b>Çekim İpucu:</b> Lapçinler Sokak&apos;taki geleneksel taş kemerli kapı girişini kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi Şabat nedeniyle içi kapalı; dış cephe 7/24.]]></description>
+        <Point><coordinates>28.945353,41.033161,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kariye Camii (Chora Manastırı)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (11.–14. yy)<br/><b>Semt:</b> Edirnekapı<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#16)<br/><br/>Dünyadaki geç Bizans mozaik ve fresk sanatının zirvesi sayılan Chora Manastırı; Osmanlı&apos;da camiye çevrilmiş, bugün hem cami hem alt/narteks ziyaret alanıdır.<br/><br/><b>Çekim İpucu:</b> Dışarıdaki taş-tuğla kubbe dizilimini ve önündeki tarihi ahşap Kariye evlerini aynı karede çekin; iç mozaiklerde Anastasis sahnesini kaçırmayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık; yabancı/turistik ziyaret alanı biletli, ibadet vakitlerine dikkat.]]></description>
+        <Point><coordinates>28.939167,41.031111,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fenari İsa Camii (Lips Manastırı)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (907 / 13. yy)<br/><b>Semt:</b> Vatan Cad. / Fatih<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#19)<br/><br/>10. yüzyıl (907) Kuzey Kilisesi ve 13. yüzyıl Palaiologos dönemi Güney Kilisesi olarak yan yana iki Bizans kilisesinin Osmanlı&apos;da camiye birleştirildiği eşsiz yapı.<br/><br/><b>Çekim İpucu:</b> Vatan Caddesi tarafından üç katlı tuğla süslemeli apsis cephesini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet saatleri civarı açık (ücretsiz); dış cephe 7/24.]]></description>
+        <Point><coordinates>28.944,41.015381,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Pierre ve St. Paul Kilisesi</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1843)<br/><b>Semt:</b> Galata / Kuledibi<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#9)<br/><br/>Gaspare Fossati&apos;nin tasarladığı, Galata Surları&apos;nın bir duvarına bitişik 19. yüzyıl Dominiken kilisesi; içinde ikonik Hodegetria Meryem ikonu bulunur.<br/><br/><b>Çekim İpucu:</b> Avlu kapısındaki taş çerçeveyi ve yan duvarına bitişik eski Galata sur kalıntısını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ayin ve ziyaret saatlerinde kapı açık olabiliyor; dış avlu kapısı 7/24.]]></description>
+        <Point><coordinates>28.972945,41.024839,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Neve Şalom Sinagogu &amp; 500. Yıl Müzesi</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Cumhuriyet (1951)<br/><b>Semt:</b> Galata / Şişhane<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#13)<br/><br/>Türkiye&apos;nin en büyük Sefarad sinagogu ve hemen bitişiğinde 500 yıllık Osmanlı-Türk Yahudi tarihini sergileyen müze.<br/><br/><b>Çekim İpucu:</b> Dış cephedeki kesme taş mimariyi çekebilirsiniz.<br/><b>Cumartesi / Giriş:</b> Cumartesi Şabat günü olduğu için müze ve sinagog kapalı; sadece dışarıdan görülür.]]></description>
+        <Point><coordinates>28.9725,41.026667,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kırım Anıt Kilisesi (Christ Church)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1858–1868)<br/><b>Semt:</b> Galata / Serdar-ı Ekrem<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#17)<br/><br/>Kırım Savaşı&apos;nda ölen İngiliz askerleri anısına Malta ve Galata taşı kullanılarak yapılmış İstanbul&apos;daki en saf Neo-Gotik Anglikan kilisesi.<br/><br/><b>Çekim İpucu:</b> Serdar-ı Ekrem&apos;in devamındaki taş bahçeden sivri gotik kemerleri ve gül penceresini kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi genelde bahçe/giriş saatlere bağlı açık (ücretsiz); dış cephe demir parmaklıktan her an çekilir.]]></description>
+        <Point><coordinates>28.9771,41.0277,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Antuan Katolik Kilisesi</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1906–1912)<br/><b>Semt:</b> İstiklal Cad. / Galatasaray<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#20)<br/><br/>Giulio Mongeri&apos;nin İtalyan Neo-Gotik üslupta kırmızı tuğla ile inşa ettiği, İstiklal Caddesi&apos;nin en büyük ve görkemli Katolik bazilikası.<br/><br/><b>Çekim İpucu:</b> İki kanatlı apartman geçidinden avluya girip kırmızı tuğla cepheyi simetrik alın; içeride yüksek vitray gül penceresini ve kemer tonozlarını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ücretsiz ziyarete açık (~09:00–19:00).]]></description>
+        <Point><coordinates>28.977222,41.032222,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Küçük Ayasofya Camii (Sergios ve Bakkhos)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (527–536)<br/><b>Semt:</b> Küçük Ayasofya / Kadırga<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#1)<br/><br/>Justinianos&apos;un Ayasofya&apos;dan birkaç yıl önce yaptırdığı sekizgen planlı model kilise; içindeki 2 sıra sütunlu galeri ve Yunanca kabartma imparatorluk kitabesi mucizevidir.<br/><br/><b>Çekim İpucu:</b> İç galeriden merkezdeki sekizgen sütun dizilimini ve kubbe dilimlerini mutlaka geniş açıyla çekin; dış bahçe kedileriyle huzurlu.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde ücretsiz açık.]]></description>
+        <Point><coordinates>28.971944,41.002778,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Surp Kevork Ermeni Kilisesi (Sulu Manastır)</name>
+        <styleUrl>#cat-kilise_sinagog</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (11. yy / 1887)<br/><b>Semt:</b> Samatya / Kocamustafapaşa<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#7)<br/><br/>Bizans Peribleptos Manastırı kalıntıları (altında ayazma/sarnıç) üzerine 1461&apos;de ilk Ermeni Patrikhanesi olarak kurulan tarihi manastır-kilise.<br/><br/><b>Çekim İpucu:</b> Geniş avlusundaki tarihi Ermenice kitabeleri, çan kulesini ve alt yapı taş duvarlarını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi gün boyu genelde avlu/kilise ziyaret saatlerinde açık (ücretsiz); dış kapı 7/24.]]></description>
+        <Point><coordinates>28.933147,41.001865,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Hanlar, Çarşılar &amp; Tarihi Binalar (14)</name>
+      <Placemark>
+        <name>Four Seasons Sultanahmet (Eski Cezaevi)</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1918–1919)<br/><b>Semt:</b> Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#20)<br/><br/>Mimar Kemaleddin Bey&apos;in Birinci Ulusal Mimarlık Akımı üslubunda yaptığı eski Sultanahmet Cezaevi; Nâzım Hikmet, Kemal Tahir ve Orhan Kemal&apos;in yattığı bina bugün otel olarak yaşıyor.<br/><br/><b>Çekim İpucu:</b> Sarı sıvalı cephedeki turkuaz Kütahya çinilerini ve sivri kemerli giriş kapısını sokak tarafından çekin.<br/><b>Cumartesi / Giriş:</b> Otel dış cephesi 7/24 ücretsiz; iç avluya resepsiyondan izinle kısa bakış atılabilir.]]></description>
+        <Point><coordinates>28.98,41.006389,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Soğukçeşme Sokağı</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (19.–20. yy)<br/><b>Semt:</b> Alemdar / Sultanahmet<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#21)<br/><br/>Topkapı dış suru (Sur-u Sultani) ile Ayasofya arasına sıkışmış, 19. yüzyıl ahşap İstanbul konaklarının sıralandığı araç trafiğine kapalı tarihi sokak; içinde antik Roma sarnıcı da bulunur.<br/><br/><b>Çekim İpucu:</b> Sokağın başından veya sonundan konakların cumbalarıyla hemen yanındaki Sur-u Sultani taş duvarının kontrastını çekin.<br/><b>Cumartesi / Giriş:</b> Açık sokak, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.980515,41.00917,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sirkeci Garı &amp; İstanbul Demiryolu Müzesi</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1890)<br/><b>Semt:</b> Sirkeci<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#30)<br/><br/>Orient Express&apos;in son durağı olarak Alman mimar August Jasmund&apos;un Oryantalist üslupta tasarladığı tuğla-taş ve vitraylı tarihi gar binası.<br/><br/><b>Çekim İpucu:</b> Ana girişteki at nalı kemerli pencereleri, saat kulesini ve peron tarafından tarihi demir makas çatıyı mutlaka çekin.<br/><b>Cumartesi / Giriş:</b> Gar holü 7/24 açık; Demiryolu Müzesi genelde Salı–Cumartesi 09:00–17:00 ücretsiz.]]></description>
+        <Point><coordinates>28.977222,41.015,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Büyük Postane (Sirkeci)</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1909)<br/><b>Semt:</b> Sirkeci / Hobyar<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#31)<br/><br/>Mimar Vedat Tek&apos;in Birinci Ulusal Mimarlık Akımı şaheseri. Kütahya çinili cephesi, dev cam tavanlı orta holü ve çift kuleli taş işçiliğiyle İstanbul&apos;un en fotojenik sivil binalarından biridir.<br/><br/><b>Çekim İpucu:</b> İçerideki muhteşem vitraylı cam tavanı tam merkezden yukarı bakarak ve iki katlı mermer kemer galerilerini geniş açıyla çekin.<br/><b>Cumartesi / Giriş:</b> Dış cephe 7/24 açık; Cumartesi Posta Müzesi kapalı olabilir ancak gişe/hol durumu saatine göre değişir — dış cephe garantidir.]]></description>
+        <Point><coordinates>28.974115,41.014412,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>IV. Vakıf Han</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1911–1926)<br/><b>Semt:</b> Sirkeci / Bahçekapı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#32)<br/><br/>Mimar Kemaleddin Bey&apos;in Birinci Ulusal Mimarlık Akımı&apos;nın simge eseri; 7 katlı küfeki taş cephesi ve kubbeli köşe kuleleriyle erken 20. yüzyıl mimarisinin doruk noktasıdır.<br/><br/><b>Çekim İpucu:</b> Tramvay durağı karşısından köşe kubbelerini ve simetrik kemerli pencere sıralarını gökyüzüyle kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Dış cephe Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.974106,41.015826,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mısır Çarşısı</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1664)<br/><b>Semt:</b> Eminönü<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#3)<br/><br/>Yeni Cami külliyesinin gelir kaynağı olarak L şeklinde inşa edilen tarihi kapalı baharat çarşısı; dört büyük restorasyon dönemi geçirmiş olup almaşık taş-tuğla duvarlarıyla dikkat çeker.<br/><br/><b>Çekim İpucu:</b> İçerideki tonozlu koridorların kesişim noktasından renkli baharat tezgâhlarıyla derinlik perspektifi yakalayın.<br/><b>Cumartesi / Giriş:</b> Cumartesi tam gün açık (08:00–19:30), giriş ücretsiz.]]></description>
+        <Point><coordinates>28.970556,41.016389,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kürkçü Han (Fatih Devri İlk Büyük Han)</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1467)<br/><b>Semt:</b> Mahmutpaşa / Çakmakçılar<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#6)<br/><br/>Sadrazam Mahmud Paşa&apos;nın 1467&apos;de yaptırdığı, İstanbul&apos;da ayakta kalan en eski büyük ticaret hanı. Erken Osmanlı taş-tuğla almaşık örgüsünü birebir gösterir.<br/><br/><b>Çekim İpucu:</b> İkinci avlu kemerlerini ve dış cephedeki taş-tuğla sıra işçiliğini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi iş saatlerinde (09:00–18:00) avlu açık ve ücretsiz.]]></description>
+        <Point><coordinates>28.970366,41.013117,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Büyük Yeni Han</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1764)<br/><b>Semt:</b> Çakmakçılar Yokuşu<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#8)<br/><br/>III. Mustafa döneminde yaptırılan 3 katlı, 160 odalı İstanbul&apos;un ikinci büyük tarihi ticaret hanı; gümüş ve pirinç ustalarının atölyeleri hâlâ yaşar.<br/><br/><b>Çekim İpucu:</b> İç avludaki üç katlı tuğla-taş kemerli koridorların simetrisini uçtan uca çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi 09:00–18:00 arası açık, ücretsiz.]]></description>
+        <Point><coordinates>28.968964,41.013358,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Zincirli Han</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (18. yy)<br/><b>Semt:</b> Mercan / Kapalıçarşı İçi<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#9)<br/><br/>Kapalıçarşı&apos;nın kuzeydoğu çıkışında yer alan, ortasındaki dev ağaç ve iki katlı mermer/taş revaklarıyla kuyumcu atölyelerinin bulunduğu çok fotojenik küçük han.<br/><br/><b>Çekim İpucu:</b> Avludaki ağacın dalları arasından iki katlı kemerli revakları ve üst kattaki sıcak ışıklı atölye pencerelerini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi 09:00–18:30 açık, ücretsiz.]]></description>
+        <Point><coordinates>28.968861,41.01138,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kapalıçarşı (Cevahir Bedesteni &amp; Nuruosmaniye Kapısı)</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1461)<br/><b>Semt:</b> Beyazıt<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#10)<br/><br/>Fatih Sultan Mehmed&apos;in Ayasofya&apos;ya gelir getirmesi için Cevahir Bedesteni ile başlattığı, 60&apos;tan fazla sokağı ve 4000 dükkânıyla dünyanın en eski ve büyük kapalı çarşılarından biri.<br/><br/><b>Çekim İpucu:</b> Kalpakçılar Caddesi&apos;nde yüksek pencerelerden süzülen ışık huzmelerini ve Nuruosmaniye kapısının üstündeki Osmanlı armasını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi tam gün açık (08:30–19:00), ücretsiz. (Pazar kapalı olduğu için Cumartesi ideal!)]]></description>
+        <Point><coordinates>28.968056,41.010556,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sahaflar Çarşısı</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı, Cumhuriyet (15.–20. yy)<br/><b>Semt:</b> Beyazıt<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#17)<br/><br/>Bizans&apos;tan beri kitapçıların bulunduğu alan; Osmanlı&apos;dan bugüne taş kemerli avlu içinde eski kitaplar, hat örnekleri ve büstlerle yaşayan kültür durağı.<br/><br/><b>Çekim İpucu:</b> Beyazıt Camii yanındaki kemerli kapıdan içeri girip kitap tezgâhları ile gölgeli ağaç altını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–19:00), ücretsiz.]]></description>
+        <Point><coordinates>28.966181,41.010267,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fener Rum Erkek Lisesi (Kırmızı Mektep)</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1881–1883)<br/><b>Semt:</b> Fener<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#7)<br/><br/>Marsilya&apos;dan getirilen kırmızı ateş tuğlaları ve şato görünümlü kubbeli kulesiyle Fener sırtlarına hükmeden neo-bizans/eklektik anıtsal okul binası.<br/><br/><b>Çekim İpucu:</b> Sancaktar Yokuşu&apos;ndan çıkarken sokak içindeki perspektifi veya Haliç kıyısından (Balat sahil parkı) tüm tepe silüetini çekin.<br/><b>Cumartesi / Giriş:</b> Aktif okul olduğu için iç ziyarete kapalı; dış cephe her zaman ücretsiz çekilir.]]></description>
+        <Point><coordinates>28.949392,41.029216,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Balat Merdivenli Yokuş &amp; Kiremit Caddesi</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (19.–20. yy)<br/><b>Semt:</b> Balat<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#11)<br/><br/>19. yüzyıl sonu ile erken Cumhuriyet dönemine ait renkli cumbalı sıra evleriyle Balat&apos;ın en ünlü sokak dokusu.<br/><br/><b>Çekim İpucu:</b> Merdivenli Yokuş&apos;un tam alt basamağından yukarı simetrik ya da Kiremit Caddesi köşesinden cumbaların ritmini çekin.<br/><b>Cumartesi / Giriş:</b> Açık sokak, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.9456,41.0328,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Cibali Kapısı &amp; Eski Cibali Tütün Fabrikası (Kadir Has Üni.)</name>
+        <styleUrl>#cat-han_carsi</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı, Cumhuriyet (15.–19. yy)<br/><b>Semt:</b> Cibali<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#21)<br/><br/>Haliç surlarının Cibali Kapısı ve hemen arkasında 1884&apos;te Alexandre Vallaury&apos;nin tasarladığı Osmanlı Reji Tütün Fabrikası; altında Bizans sarnıcı ve Osmanlı hamamı müzesi barındırır.<br/><br/><b>Çekim İpucu:</b> Haliç sahilinden kırmızı-tuğlalı fabrika cephesini ve hemen yanındaki taş Cibali sur kapısını kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Dış cephe 7/24 ücretsiz; iç Rezan Has Müzesi Cumartesi genelde açık (biletli).]]></description>
+        <Point><coordinates>28.958168,41.02539,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Müzeler (5)</name>
+      <Placemark>
+        <name>Büyük Saray Mozaikleri Müzesi</name>
+        <styleUrl>#cat-muze</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans (5.–6. yy)<br/><b>Semt:</b> Sultanahmet / Arasta<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#19)<br/><br/>Bizans İmparatorluk Büyük Sarayı&apos;nın peristil avlusunun zeminini süsleyen dünyadaki en canlı geç antik dönem av ve günlük yaşam mozaikleri.<br/><br/><b>Çekim İpucu:</b> Işık loş ve yansıtıcı olabildiği için polarize filtre yoksa cam yansımasını önleyecek eğik açı seçin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–18:30); MüzeKart geçerli.]]></description>
+        <Point><coordinates>28.976667,41.004444,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>İstanbul Arkeoloji Müzeleri &amp; Çinili Köşk</name>
+        <styleUrl>#cat-muze</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1472 / 1891)<br/><b>Semt:</b> Gülhane / Osman Hamdi Bey<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#22)<br/><br/>Osman Hamdi Bey&apos;in kurduğu neoklasik ana müze binası (1891) ve karşısında Fatih&apos;in 1472&apos;de yaptırdığı İstanbul&apos;daki en eski Osmanlı sivil yapısı Çinili Köşk aynı avluda durur.<br/><br/><b>Çekim İpucu:</b> Çinili Köşk&apos;ün turkuaz-lacivert çinili revakını ve Arkeoloji Müzesi&apos;nin merdivenli neoklasik sütunlu cephesini altın oranda çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–18:30); MüzeKart geçerli (bazı kanatlarda dönemsel restorasyon olabilir).]]></description>
+        <Point><coordinates>28.981389,41.011667,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gülhane Sarnıcı &amp; İslam Bilim ve Teknoloji Tarihi Müzesi</name>
+        <styleUrl>#cat-muze</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (5.–6. yy / 16. yy)<br/><b>Semt:</b> Gülhane Parkı<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#24)<br/><br/>Topkapı surlarına bitişik Has Ahırlar yapısı içinde kurulu bilim tarihi müzesi ve hemen bitişiğinde keşfedilip restore edilmiş Bizans dönemine ait Gülhane Sarnıcı.<br/><br/><b>Çekim İpucu:</b> Müze bahçesindeki usturlap/küre replikalarını ve yakındaki Gülhane Sarnıcı&apos;nın tuğla tonozlarını çekin.<br/><b>Cumartesi / Giriş:</b> Müze Cumartesi 09:00–18:30 açık (MüzeKart); sarnıç dönemsel açık.]]></description>
+        <Point><coordinates>28.978968,41.013219,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Türkiye İş Bankası Müzesi (Eski Yenicami Şubesi)</name>
+        <styleUrl>#cat-muze</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1892 / 1928)<br/><b>Semt:</b> Bahçekapı / Sirkeci<br/><b>Rota:</b> Rota 1: İmparatorluk Çekirdeği (#33)<br/><br/>Önce Osmanlı Postanesi/İtibar-ı Milli Bankası, ardından Cumhuriyet&apos;in ilk bankalarından İş Bankası&apos;nın İstanbul merkezi olan neo-rönesans bina.<br/><br/><b>Çekim İpucu:</b> Ana gişe holündeki mermer sütunları, vitray tavanı ve bodrumdaki orijinal çelik kasa dairesini çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (10:00–18:00), ücretsiz giriş.]]></description>
+        <Point><coordinates>28.972601,41.016094,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Galata Mevlevihanesi Müzesi</name>
+        <styleUrl>#cat-muze</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1491 / 1765)<br/><b>Semt:</b> Tünel / Galip Dede Cad.<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#18)<br/><br/>İstanbul&apos;un ilk Mevlevihanesi (1491); sekizgen ahşap semahanesi, hamuşan (mezarlık) bahçesi, Şeyh Galip Türbesi ve Hasan Ağa Sebili&apos;yle huzurlu bir külliye.<br/><br/><b>Çekim İpucu:</b> Sekizgen semahanenin ahşap kafeslerini ve girişteki oymalı Osmanlı sebil-mezar taşlarını çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–17:30/18:30); MüzeKart geçerli.]]></description>
+        <Point><coordinates>28.975,41.028056,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Meydanlar, Kuleler, Surlar &amp; Kapılar (6)</name>
+      <Placemark>
+        <name>İstanbul Üniversitesi Ana Kapısı &amp; Beyazıt Kulesi</name>
+        <styleUrl>#cat-meydan_sur</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1828 / 1866)<br/><b>Semt:</b> Beyazıt<br/><b>Rota:</b> Rota 2: Çarşılar, Hanlar &amp; 3. Tepe (#16)<br/><br/>Eski Harbiye Nezareti&apos;nin görkemli taş taç kapısı ve arkasında 85 metrelik beyaz mermer Beyazıt Yangın Kulesi; Cumhuriyet&apos;te üniversiteye dönüşen tarihi külliye.<br/><br/><b>Çekim İpucu:</b> Beyazıt Meydanı&apos;ndan taş taç kapıyı ve hemen arkada simetrik yükselen Beyazıt Kulesi&apos;ni tam eksenden kadrajlayın.<br/><b>Cumartesi / Giriş:</b> Kapı ve meydan dışarıdan 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.964722,41.012778,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anemas Zindanları &amp; Blakhernai Surları</name>
+        <styleUrl>#cat-meydan_sur</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans (12. yy)<br/><b>Semt:</b> Ayvansaray<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#14)<br/><br/>Bizans İmparatorluk sarayı Blakhernai&apos;ye bitişik, 14 tonozlu hücre ve iki dev kulesiyle (Isaac Angelos ve Anemas kuleleri) İstanbul&apos;un en etkileyici sur kesiti.<br/><br/><b>Çekim İpucu:</b> Ayvansaray sahil tarafından yukarı bakan dev payandalı kuleleri ve taş/tuğla örgüyü uzun odakla çekin.<br/><b>Cumartesi / Giriş:</b> Dış surlar 7/24 ücretsiz görüntülenir (iç zindan erişimi İBB restorasyon/ziyaret saatine bağlı).]]></description>
+        <Point><coordinates>28.94083,41.03848,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Edirnekapı &amp; Theodosius Kara Surları</name>
+        <styleUrl>#cat-meydan_sur</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Osmanlı (408–413)<br/><b>Semt:</b> Edirnekapı<br/><b>Rota:</b> Rota 3: Haliç, Fener, Balat &amp; Sur İçi (#18)<br/><br/>5. yüzyıldan kalma üç kademeli (hendek, ön sur, ana sur ve burçlar) Theodosius Kara Surları&apos;nın ve Fatih&apos;in şehre girdiği kapılardan Edirnekapı&apos;nın anıtsal kesiti.<br/><br/><b>Çekim İpucu:</b> Fevzipaşa Caddesi veya dış sur yolu üzerindeki burçların üzerinden sur şeridinin ufka uzanışını çekin.<br/><b>Cumartesi / Giriş:</b> Açık alan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.936748,41.029954,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Galata Köprüsü</name>
+        <styleUrl>#cat-meydan_sur</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1845 / 1994)<br/><b>Semt:</b> Karaköy – Eminönü<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#1)<br/><br/>Tarihi Yarımada (Fatih) ile Ceneviz Galatası&apos;nı birleştiren iki katlı açılır köprü; hem Süleymaniye-Yeni Cami hem Galata Kulesi silüetini aynı anda görmenin tek noktasıdır.<br/><br/><b>Çekim İpucu:</b> Alt veya üst güverteden gün batımında balıkçılarla birlikte Eminönü camilerini veya kuzeye bakarak Galata Kulesi&apos;ni çekin.<br/><b>Cumartesi / Giriş:</b> Açık köprü, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.973056,41.02,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yedikule Hisarı &amp; Altın Kapı (Porta Aurea)</name>
+        <styleUrl>#cat-meydan_sur</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Antik / Roma, Bizans, Osmanlı, Cumhuriyet (390 / 1458)<br/><b>Semt:</b> Yedikule<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#9)<br/><br/>Roma İmparatoru Theodosius&apos;un mermer Altın Zafer Kapısı (Porta Aurea) ile Fatih Sultan Mehmed&apos;in 1458&apos;de eklediği beşgen kulelerin birleştiği, tarihin en katmanlı savunma ve hazine kalesi.<br/><br/><b>Çekim İpucu:</b> Altın Kapı&apos;nın üçlü mermer zafer takı kalıntısını ve sur üstü yürüyüş yolundan Yedikule kuleleri + Marmara&apos;yı çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (09:00–17:00 civarı; Fatih Belediyesi işletmesi biletli, dış duvarlar ücretsiz).]]></description>
+        <Point><coordinates>28.923333,40.993056,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Belgradkapı &amp; Silivrikapı Kara Surları</name>
+        <styleUrl>#cat-meydan_sur</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Bizans, Osmanlı (5. yy)<br/><b>Semt:</b> Belgradkapı / Silivrikapı<br/><b>Rota:</b> Rota 5: Marmara Sahili &amp; Yedikule (#10)<br/><br/>Kara surlarının en iyi restore edilmiş bölümleri; çift sur duvarı, burç merdivenleri ve sur dibi hendek bostanları 1600 yıllık şehircilik izini taşır.<br/><br/><b>Çekim İpucu:</b> Belgradkapı önündeki hendek tarafından iki katlı sur kulelerini ve tarihi sur kapısını altın saat ışığında çekin.<br/><b>Cumartesi / Giriş:</b> Açık alan, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.924776,41.003653,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Galata &amp; Karaköy (Ceneviz / Levanten) (12)</name>
+      <Placemark>
+        <name>Arap Camii (San Domenico Gotik Kilisesi)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Bizans, Ceneviz, Osmanlı (1325 / 1475)<br/><b>Semt:</b> Azapkapı / Galata<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#4)<br/><br/>1325&apos;te Dominiken rahiplerin yaptığı İtalyan Gotik kilisesi (daha eski Bizans kilisesi temeli üzerine); fetihten sonra Endülüs&apos;ten gelen Müslümanlarla camiye çevrildi, kare çan kulesi minare oldu.<br/><br/><b>Çekim İpucu:</b> İtalya&apos;daki gotik kuleleri andıran kare taş çan kulesi-minareyi ve yan duvarındaki sivri gotik pencereleri kesinlikle çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi ibadet dışı saatlerde açık (ücretsiz); dış cephe 7/24.]]></description>
+        <Point><coordinates>28.970833,41.024444,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ceneviz Podesta Sarayı (Palazzo del Comune / Bereket Han)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Ceneviz, Osmanlı (1316)<br/><b>Semt:</b> Karaköy / Voyvoda Cad.<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#5)<br/><br/>Galata Ceneviz kolonisinin valilik (Podesta) sarayı; 1316&apos;da yapılan yapı Bankalar Caddesi açılırken ön yüzü tıraşlansa da yan sokaktan hâlâ dev Ceneviz taş-tuğla duvarları sapasağlam görünür.<br/><br/><b>Çekim İpucu:</b> Asıl fotoğraf Bankalar Caddesi&apos;nde değil, binanın yanındaki Kart Çınar Sokak içinde! Oradaki dev Ceneviz kemerlerini mutlaka çekin.<br/><b>Cumartesi / Giriş:</b> Han dış cepheleri ve yan sokak Cumartesi ücretsiz; avlu iş saatlerinde açık.]]></description>
+        <Point><coordinates>28.972897,41.024494,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Salt Galata (Eski Osmanlı Bankası)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1892)<br/><b>Semt:</b> Bankalar Cad. / Karaköy<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#6)<br/><br/>Alexandre Vallaury&apos;nin Neo-Rönesans ile Oryantalist üslubu birleştirerek tasarladığı görkemli Osmanlı Bankası genel müdürlüğü; bugün sergi, kütüphane ve banka müzesi.<br/><br/><b>Çekim İpucu:</b> İçerideki demir döküm asma kat kütüphanesini ve eski bankanın devasa kasa dairesini üst kattan simetrik çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (11:00–19:00), ücretsiz giriş.]]></description>
+        <Point><coordinates>28.973457,41.023807,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Saint Pierre Han</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1771)<br/><b>Semt:</b> Galata / Galata Kulesi Sk.<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#7)<br/><br/>18. yüzyılda Fransız elçiliği ve ticaret hanı olarak yapılan, şair André Chénier&apos;nin doğduğu taş avlu ve demir kepenkli geç Osmanlı-Levanten ticaret hanı.<br/><br/><b>Çekim İpucu:</b> Kemerli giriş geçidinden içerideki taş avluyu ve üst kattaki eski demir korkuluklu galerileri çekin.<br/><b>Cumartesi / Giriş:</b> Dış cephe 7/24; kültür merkezi etkinlik saatlerine göre Cumartesi gündüz açık (ücretsiz).]]></description>
+        <Point><coordinates>28.973399,41.024845,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kamondo Merdivenleri</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı (1850&apos;ler)<br/><b>Semt:</b> Karaköy / Bankalar Cad.<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#8)<br/><br/>Banker Abraham Salomon Kamondo&apos;nun torunları okula rahat yürüsün diye yaptırdığı Art Nouveau ve Neo-Barok kıvrımlı ikonik S-formlu taş merdiven.<br/><br/><b>Çekim İpucu:</b> En üst sahanlıktan aşağı doğru kıvrılan çift kollu geometrik S formunu çekin (sabah 09:00 öncesi boş olur).<br/><b>Cumartesi / Giriş:</b> Açık sokak, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.973778,41.023967,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Galata Kulesi</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Ceneviz, Osmanlı, Cumhuriyet (1348)<br/><b>Semt:</b> Galata<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#10)<br/><br/>Cenevizlilerin 1348&apos;de &apos;Christea Turris&apos; (İsa Kulesi) adıyla inşa ettiği, Osmanlı&apos;da gözetleme ve Hezarfen Ahmed Çelebi uçuşuyla ünlenen, 62,5 metrelik ikonik taş kule.<br/><br/><b>Çekim İpucu:</b> Büyük Hendek Caddesi altından, Serdar-ı Ekrem sokağından ve golden hour&apos;da Bereketzade tarafından kule silüetini; biletle çıkarsanız 360 derece panoramayı çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi açık (08:30–23:00, biletli; MüzeKart geçerliliği güncel gişeden kontrol edilir).]]></description>
+        <Point><coordinates>28.974167,41.025556,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Galata Surları Kalıntıları (Büyük Hendek / Harup Kapısı)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Ceneviz (14. yy)<br/><b>Semt:</b> Galata / Büyük Hendek<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#12)<br/><br/>1864&apos;te büyük bölümü yıkılan Ceneviz Galata Surları&apos;ndan Şişhane ve Büyük Hendek Caddesi boyunca binaların arasına sıkışmış halde kalan taş kule ve sur parçaları.<br/><br/><b>Çekim İpucu:</b> Büyük Hendek Caddesi ve Şair Ziya Paşa Yokuşu üzerindeki apartmanların arasında kalmış kesme taş kule kalıntılarını Ceneviz armalarıyla çekin.<br/><b>Cumartesi / Giriş:</b> Açık sokak, Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.972434,41.027119,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aşkenaz Sinagogu</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı (1900)<br/><b>Semt:</b> Galata / Yüksek Kaldırım<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#14)<br/><br/>İstanbul&apos;da aktif kalan tek Aşkenaz sinagogu; Gabriel Tedeschi tarafından tasarlanan Oryantalist taş cephesi ve at nalı kemerli pencereleri Yüksek Kaldırım&apos;da hemen göze çarpar.<br/><br/><b>Çekim İpucu:</b> Yüksek Kaldırım&apos;dan ya da karşı kaldırımdan Oryantalist kubbecikli ön cepheyi simetrik çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi Şabat günü içi kapalı; dış cephe 7/24.]]></description>
+        <Point><coordinates>28.97509,41.02521,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>İtalyan Sinagogu (Kal de los İtalyanos)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (19. yy / 1931)<br/><b>Semt:</b> Galata / Şair Ziya Paşa<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#15)<br/><br/>1931&apos;de Neo-Gotik ve Neo-Klasik karması beyaz cepheyle yenilenen Galata&apos;nın tarihi İtalyan Musevi cemaati sinagogu.<br/><br/><b>Çekim İpucu:</b> Şair Ziya Paşa Yokuşu&apos;ndan ikiz sivri kemerli cepheyi merdiven dokusuyla birlikte çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi Şabat günü içi kapalı; dış cephe 7/24.]]></description>
+        <Point><coordinates>28.972546,41.025424,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Doğan Apartmanı (Helbig Apartmanı)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[⭐ Öncelikli Çekim Noktası<br/><b>Dönem:</b> Osmanlı, Cumhuriyet (1892–1894)<br/><b>Semt:</b> Galata / Serdar-ı Ekrem<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#16)<br/><br/>Belçikalı Helbig ailesi için Neo-Barok tarzda inşa edilmiş 7 katlı U-planlı ikonik apartman; demir döküm balkonları ve iç avlusuyla Galata&apos;nın en şık konut yapısıdır.<br/><br/><b>Çekim İpucu:</b> Serdar-ı Ekrem Caddesi&apos;nden U-şekilli avluyu çerçeveleyen giriş kapısını ve köşe kulecikleri çekin (özel mülk avluya izinsiz girilmez).<br/><b>Cumartesi / Giriş:</b> Dış cephe Cumartesi 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.976001,41.027225,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Tarihi Tünel (1875 Füniküleri)</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Osmanlı, Cumhuriyet (1875)<br/><b>Semt:</b> Karaköy – Beyoğlu<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#19)<br/><br/>Londra&apos;dan sonra dünyanın en eski ikinci yeraltı raylı toplu taşıma sistemi (1875). Karaköy ve Beyoğlu giriş binaları 19. yüzyıl endüstri mirasıdır.<br/><br/><b>Çekim İpucu:</b> Karaköy girişindeki taş kemerli tarihi tabelayı ve tünel vagonunun kırmızı-siyah nostaljik ön yüzünü çekin.<br/><b>Cumartesi / Giriş:</b> Cumartesi tam gün çalışıyor (İstanbulkart ile giriş).]]></description>
+        <Point><coordinates>28.97481,41.02902,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Benoit Fransız Kilisesi ve Lisesi</name>
+        <styleUrl>#cat-galata_ceneviz</styleUrl>
+        <description><![CDATA[<b>Dönem:</b> Ceneviz, Osmanlı, Cumhuriyet (1427 / 1783)<br/><b>Semt:</b> Kemeraltı / Karaköy<br/><b>Rota:</b> Rota 4: Ceneviz &amp; Levanten Yakası (#21)<br/><br/>1427&apos;de Cenevizli Benedikten keşişlerin kurduğu manastır; saat kulesi, tuğla-taş apsis kalıntısı ve 18. yüzyıl çeşmesiyle Karaköy&apos;ün en eski kurumudur.<br/><br/><b>Çekim İpucu:</b> Kemeraltı Caddesi&apos;nden Ceneviz/Osmanlı katmanlı taş saat kulesini ve okul cephesini çekin.<br/><b>Cumartesi / Giriş:</b> Okul olduğu için içi kapalı; dış cephe ve kule 7/24 ücretsiz.]]></description>
+        <Point><coordinates>28.976402,41.025313,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fatih &amp; Galata — Tarihi Fotoğraf ve Keşif Haritası</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-elev: #162033;
+      --bg-card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.16);
+      --green: #10b981;
+      --sidebar-w: 410px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; height: 100%; width: 100%;
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      overflow: hidden;
+    }
+    .app {
+      display: flex; height: 100vh; width: 100vw; position: relative;
+    }
+    /* Sidebar */
+    .sidebar {
+      width: var(--sidebar-w); min-width: var(--sidebar-w);
+      height: 100%; background: var(--bg);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      z-index: 900; transition: transform 0.25s ease;
+    }
+    .header {
+      padding: 14px 16px 12px;
+      background: linear-gradient(135deg, #162033 0%, #0f172a 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .title-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      display: grid; place-items: center; color: #0f172a; font-weight: 800; font-size: 16px;
+      box-shadow: 0 4px 12px rgba(245,158,11,0.3);
+    }
+    h1 {
+      margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; color: #fff;
+    }
+    .subtitle {
+      font-size: 11.5px; color: var(--muted); margin-top: 2px;
+    }
+    .progress-wrap {
+      margin-top: 10px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 8px; padding: 7px 10px;
+    }
+    .progress-top {
+      display: flex; justify-content: space-between; font-size: 11.5px; margin-bottom: 5px;
+    }
+    .progress-bar {
+      height: 6px; background: #0f172a; border-radius: 99px; overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #10b981);
+      transition: width 0.25s ease;
+    }
+
+    /* Controls */
+    .controls {
+      padding: 10px 14px; border-bottom: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 8px;
+      background: var(--bg-elev);
+      max-height: 46vh; overflow-y: auto;
+    }
+    .search-wrap { position: relative; }
+    .search-input {
+      width: 100%; padding: 8px 30px 8px 11px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--bg);
+      color: var(--text); font-size: 13px; outline: none;
+    }
+    .search-input:focus { border-color: var(--gold); }
+    .search-clear {
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+      background: none; border: none; color: var(--muted); cursor: pointer;
+      font-size: 14px; display: none;
+    }
+    .section-label {
+      font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); font-weight: 700; display: flex; justify-content: space-between; align-items: center;
+    }
+    .reset-link {
+      color: var(--gold); cursor: pointer; font-size: 11px; text-transform: none;
+      letter-spacing: 0; background: none; border: none; padding: 0;
+    }
+    .pill-row {
+      display: flex; flex-wrap: wrap; gap: 5px;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 8px; border-radius: 99px; font-size: 11.5px;
+      background: var(--bg); border: 1px solid var(--border);
+      color: #cbd5e1; cursor: pointer; user-select: none;
+      transition: all 0.15s ease;
+    }
+    .pill:hover { border-color: #64748b; color: #fff; }
+    .pill.active {
+      background: var(--gold-soft); border-color: var(--gold); color: #fde68a; font-weight: 600;
+    }
+    .pill.route-active {
+      color: #fff; font-weight: 600;
+    }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+    }
+    .cat-pill.dimmed { opacity: 0.42; }
+
+    /* List */
+    .spot-list {
+      flex: 1; overflow-y: auto; padding: 8px 10px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .spot-card {
+      background: var(--bg-elev); border: 1px solid var(--border);
+      border-radius: 10px; padding: 9px 10px; cursor: pointer;
+      transition: border-color 0.15s, transform 0.1s;
+      display: flex; gap: 9px; align-items: flex-start;
+    }
+    .spot-card:hover { border-color: #64748b; background: var(--bg-card); }
+    .spot-card.active { border-color: var(--gold); background: rgba(245,158,11,0.08); }
+    .spot-card.checked { opacity: 0.68; }
+    .check-btn {
+      width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0;
+      border: 1.5px solid #475569; background: var(--bg);
+      color: transparent; display: grid; place-items: center;
+      cursor: pointer; font-size: 13px; margin-top: 1px;
+    }
+    .check-btn.done {
+      background: var(--green); border-color: var(--green); color: #052e16; font-weight: 800;
+    }
+    .spot-meta { flex: 1; min-width: 0; }
+    .spot-title {
+      font-size: 13px; font-weight: 600; color: #f8fafc; line-height: 1.3;
+      display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+    }
+    .spot-sub {
+      font-size: 11px; color: var(--muted); margin-top: 3px;
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .era-mini {
+      display: inline-block; padding: 1px 6px; border-radius: 4px;
+      font-size: 10px; background: #0f172a; border: 1px solid #334155; color: #cbd5e1;
+    }
+    .star-tag {
+      color: var(--gold); font-size: 11px; font-weight: 700;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 10px 12px; border-top: 1px solid var(--border);
+      background: var(--bg-elev); display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px;
+    }
+    .btn {
+      padding: 7px 8px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg-card); color: #e2e8f0; font-size: 11.5px; font-weight: 600;
+      cursor: pointer; text-align: center; transition: all 0.15s;
+    }
+    .btn:hover { border-color: var(--gold); color: #fff; }
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0f172a; border-color: transparent;
+    }
+    .btn-primary:hover { filter: brightness(1.06); color: #0f172a; }
+
+    /* Map */
+    .map-wrap { flex: 1; position: relative; height: 100%; }
+    #map { width: 100%; height: 100%; background: #0b1220; }
+
+    .mobile-toggle {
+      display: none; position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      z-index: 1000; padding: 10px 18px; border-radius: 99px;
+      background: #0f172a; color: #fff; border: 1px solid var(--gold);
+      font-size: 13px; font-weight: 700; box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+      cursor: pointer;
+    }
+    .mobile-close {
+      display: none; background: var(--bg-card); border: 1px solid var(--border);
+      color: #fff; border-radius: 8px; padding: 4px 10px; font-size: 12px; cursor: pointer;
+    }
+
+    /* Leaflet custom popup */
+    .leaflet-popup-content-wrapper {
+      background: #162033; color: #f1f5f9; border: 1px solid #334155;
+      border-radius: 12px; box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+    }
+    .leaflet-popup-tip { background: #162033; border: 1px solid #334155; }
+    .leaflet-popup-content { margin: 12px 14px; width: 310px !important; max-width: 78vw; }
+    .pop-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .pop-title { font-size: 14.5px; font-weight: 700; color: #fff; line-height: 1.3; margin: 0; }
+    .pop-meta { font-size: 11.5px; color: #94a3b8; margin: 4px 0 7px; }
+    .pop-eras { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+    .pop-badge {
+      padding: 2px 7px; border-radius: 5px; font-size: 10.5px; font-weight: 600;
+      background: #0f172a; border: 1px solid #334155; color: #e2e8f0;
+    }
+    .pop-summary { font-size: 12.5px; line-height: 1.45; color: #e2e8f0; margin-bottom: 8px; }
+    .pop-box {
+      background: #0f172a; border: 1px solid #263449; border-radius: 8px;
+      padding: 7px 9px; font-size: 11.5px; line-height: 1.4; margin-bottom: 6px; color: #cbd5e1;
+    }
+    .pop-box strong { color: #fbbf24; }
+    .pop-actions {
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 9px;
+    }
+    .pop-btn {
+      padding: 6px 6px; border-radius: 7px; font-size: 11px; font-weight: 600;
+      text-align: center; text-decoration: none; cursor: pointer;
+      border: 1px solid #334155; background: #1e293b; color: #f1f5f9;
+    }
+    .pop-btn:hover { border-color: #f59e0b; color: #fff; }
+    .pop-btn.done { background: #10b981; color: #052e16; border-color: #10b981; }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .sidebar {
+        position: fixed; left: 0; top: 0; bottom: 0; width: 92vw; min-width: 0; max-width: 400px;
+        transform: translateX(-100%); box-shadow: 10px 0 30px rgba(0,0,0,0.6);
+      }
+      .sidebar.open { transform: translateX(0); }
+      .mobile-toggle { display: inline-flex; align-items: center; gap: 6px; }
+      .mobile-close { display: inline-block; }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 99px; }
+  </style>
+</head>
+<body>
+<div class="app">
+  <aside id="sidebar" class="sidebar">
+    <div class="header">
+      <div class="title-row">
+        <div class="brand">
+          <div class="brand-badge">FG</div>
+          <div>
+            <h1>Fatih &amp; Galata Tarih Haritası</h1>
+            <div class="subtitle" id="subtitleCount">Yükleniyor...</div>
+          </div>
+        </div>
+        <button id="mobileClose" class="mobile-close">Haritaya Dön</button>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <span>Çekim İlerlemesi</span>
+          <strong id="progressText">0 / 0 çekildi</strong>
+        </div>
+        <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="search-wrap">
+        <input id="searchInput" class="search-input" type="text" placeholder="Yapı, semt, dönem veya ipucu ara (ör: Roma, çeşme, Balat)..." />
+        <button id="searchClear" class="search-clear" title="Temizle">✕</button>
+      </div>
+
+      <div class="pill-row">
+        <button id="toggleMust" class="pill">⭐ En İkonik Noktalar</button>
+        <button id="toggleMultiEra" class="pill">🏛️ Çok Katmanlı (2+ Dönem)</button>
+        <button id="toggleUnchecked" class="pill">⬜ Çekilmeyenler</button>
+        <button id="toggleRoutes" class="pill active">🛣️ Rota Çizgileri</button>
+      </div>
+
+      <div class="section-label">
+        <span>Yürüyüş Rotaları</span>
+      </div>
+      <div id="routePills" class="pill-row"></div>
+
+      <div class="section-label">
+        <span>Kategoriler</span>
+        <button id="resetCats" class="reset-link" style="display:none;">Tümünü Aç</button>
+      </div>
+      <div id="categoryPills" class="pill-row"></div>
+
+      <div class="section-label"><span>Dönem Filtresi</span></div>
+      <div id="eraPills" class="pill-row"></div>
+    </div>
+
+    <div id="spotList" class="spot-list"></div>
+
+    <div class="footer">
+      <button id="btnFit" class="btn" title="Görünür noktaları ekrana sığdır">Tümünü Sığdır</button>
+      <button id="btnKml" class="btn btn-primary" title="Seçili noktaları Google My Maps için KML indir">KML İndir</button>
+      <button id="btnJson" class="btn" title="Seçili noktaları JSON olarak indir">JSON İndir</button>
+    </div>
+  </aside>
+
+  <main class="map-wrap">
+    <div id="map"></div>
+  </main>
+
+  <button id="mobileToggle" class="mobile-toggle">☰ Liste &amp; Filtreler (<span id="mobileCount">0</span>)</button>
+</div>
+
+<script src="./data/spots.js"></script>
+<script>
+(function () {
+  const SPOTS = window.FATIH_SPOTS || [];
+  const CATEGORIES = window.FATIH_CATEGORIES || [];
+  const ROUTES = window.FATIH_ROUTES || [];
+  const CAT_MAP = Object.fromEntries(CATEGORIES.map(c => [c.id, c]));
+  const ROUTE_MAP = Object.fromEntries(ROUTES.map(r => [r.id, r]));
+  const ERAS = ['Tümü', 'Antik / Roma', 'Bizans', 'Ceneviz', 'Osmanlı', 'Cumhuriyet'];
+  const STORAGE_KEY = 'fatih_photo_checked_v1';
+
+  let checkedSet = new Set();
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    if (Array.isArray(saved)) checkedSet = new Set(saved);
+  } catch (_) {}
+
+  const state = {
+    search: '',
+    mustOnly: false,
+    multiEraOnly: false,
+    uncheckedOnly: false,
+    showRoutes: true,
+    routeId: 0, // 0 = all
+    activeCats: new Set(CATEGORIES.map(c => c.id)),
+    era: 'Tümü',
+    selectedId: null
+  };
+
+  // Base maps (no API key required)
+  const esriStreet = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19, attribution: 'Tiles &copy; Esri'
+  });
+  const esriDark = L.layerGroup([
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 16, attribution: 'Tiles &copy; Esri'
+    }),
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 16
+    })
+  ]);
+  const esriSat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19, attribution: 'Tiles &copy; Esri'
+  });
+
+  const map = L.map('map', {
+    center: [41.014, 28.965],
+    zoom: 14,
+    layers: [esriStreet],
+    zoomControl: true
+  });
+
+  L.control.layers({
+    'Esri Sokak Haritası': esriStreet,
+    'Koyu Tema (Esri Dark)': esriDark,
+    'Uydu (Esri Satellite)': esriSat
+  }, null, { position: 'topright' }).addTo(map);
+
+  const routeLayer = L.layerGroup().addTo(map);
+  const markerLayer = L.layerGroup().addTo(map);
+  const markersById = new Map();
+
+  function escHtml(s) {
+    return String(s || '')
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function saveChecked() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...checkedSet])); } catch (_) {}
+  }
+
+  function makeIcon(spot, isChecked) {
+    const cat = CAT_MAP[spot.category] || { color: '#f59e0b' };
+    const isFourEra = spot.id === 'balikesir-han';
+    const size = isFourEra ? 34 : (spot.mustShoot ? 28 : 22);
+    const fill = isChecked ? '#10b981' : cat.color;
+    const stroke = isFourEra ? '#fde047' : (spot.mustShoot ? '#ffffff' : '#0f172a');
+    const strokeW = isFourEra ? 3 : (spot.mustShoot ? 2.2 : 1.8);
+    const badge = isChecked
+      ? `<text x="50%" y="54%" text-anchor="middle" dominant-baseline="central" fill="#052e16" font-size="12" font-weight="900">✓</text>`
+      : (isFourEra
+          ? `<text x="50%" y="53%" text-anchor="middle" dominant-baseline="central" fill="#0f172a" font-size="12" font-weight="900">4</text>`
+          : (spot.mustShoot ? `<circle cx="50%" cy="50%" r="3.4" fill="#fff"/>` : ''));
+
+    const halo = isFourEra
+      ? `<circle cx="17" cy="17" r="15.5" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3 2"/>`
+      : '';
+
+    const cx = size / 2;
+    const r = (size / 2) - 4;
+    const html = `
+      <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" style="filter:drop-shadow(0 2px 5px rgba(0,0,0,0.55)); opacity:${isChecked ? 0.72 : 1}">
+        ${halo}
+        <circle cx="${cx}" cy="${cx}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${strokeW}"/>
+        ${badge}
+      </svg>`;
+    return L.divIcon({
+      className: 'custom-pin',
+      html,
+      iconSize: [size, size],
+      iconAnchor: [cx, cx],
+      popupAnchor: [0, -cx + 2]
+    });
+  }
+
+  function popupHtml(spot) {
+    const cat = CAT_MAP[spot.category] || { name: spot.category, color: '#f59e0b' };
+    const route = ROUTE_MAP[spot.route] || { name: 'Rota ' + spot.route, color: '#94a3b8' };
+    const done = checkedSet.has(spot.id);
+    const eras = (spot.eras || []).map(e => `<span class="pop-badge">${escHtml(e)}</span>`).join('');
+    const gmaps = `https://www.google.com/maps/search/?api=1&query=${spot.lat},${spot.lng}`;
+    const street = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${spot.lat},${spot.lng}`;
+
+    return `
+      <div>
+        <div class="pop-head">
+          <h3 class="pop-title">${spot.mustShoot ? '⭐ ' : ''}${escHtml(spot.name)}</h3>
+        </div>
+        <div class="pop-meta">
+          <span style="color:${cat.color};font-weight:700;">● ${escHtml(cat.short || cat.name)}</span>
+          · ${escHtml(spot.neighborhood)} · ${escHtml(spot.year)}
+        </div>
+        <div class="pop-eras">
+          ${eras}
+          <span class="pop-badge" style="border-color:${route.color};color:#fff;">Rota ${spot.route} #${spot.routeOrder}</span>
+        </div>
+        <div class="pop-summary">${escHtml(spot.summary)}</div>
+        <div class="pop-box"><strong>📷 Çekim İpucu:</strong> ${escHtml(spot.photoTip)}</div>
+        <div class="pop-box"><strong>🗓️ Cumartesi / Giriş:</strong> ${escHtml(spot.saturdayNote)}</div>
+        <div class="pop-actions">
+          <button class="pop-btn ${done ? 'done' : ''}" data-toggle-id="${escHtml(spot.id)}">
+            ${done ? '✓ Çekildi' : '○ Çekildi İşaretle'}
+          </button>
+          <a class="pop-btn" href="${gmaps}" target="_blank" rel="noopener">Google Haritalar</a>
+          <a class="pop-btn" href="${street}" target="_blank" rel="noopener">Sokak Görünümü</a>
+        </div>
+      </div>`;
+  }
+
+  function getFiltered() {
+    const q = state.search.trim().toLocaleLowerCase('tr-TR');
+    return SPOTS.filter(s => {
+      if (state.routeId && s.route !== state.routeId) return false;
+      if (!state.activeCats.has(s.category)) return false;
+      if (state.mustOnly && !s.mustShoot) return false;
+      if (state.multiEraOnly && (!s.eras || s.eras.length < 2)) return false;
+      if (state.uncheckedOnly && checkedSet.has(s.id)) return false;
+      if (state.era !== 'Tümü' && !(s.eras || []).includes(state.era)) return false;
+      if (q) {
+        const hay = [s.name, s.neighborhood, s.summary, s.photoTip, s.year, ...(s.eras || [])].join(' ').toLocaleLowerCase('tr-TR');
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderPills() {
+    // Routes
+    const rEl = document.getElementById('routePills');
+    rEl.innerHTML = `<button class="pill ${state.routeId === 0 ? 'active' : ''}" data-route="0">Tümü (${SPOTS.length})</button>` +
+      ROUTES.map(r => {
+        const cnt = SPOTS.filter(s => s.route === r.id).length;
+        const active = state.routeId === r.id;
+        const style = active ? `background:${r.color};border-color:${r.color};` : '';
+        return `<button class="pill ${active ? 'route-active' : ''}" style="${style}" data-route="${r.id}" title="${escHtml(r.area)}"><span class="dot" style="background:${r.color}"></span>Rota ${r.id} (${cnt})</button>`;
+      }).join('');
+
+    // Categories
+    const cEl = document.getElementById('categoryPills');
+    const allActive = state.activeCats.size === CATEGORIES.length;
+    document.getElementById('resetCats').style.display = allActive ? 'none' : 'inline';
+    cEl.innerHTML = CATEGORIES.map(c => {
+      const cnt = SPOTS.filter(s => s.category === c.id).length;
+      const isOn = state.activeCats.has(c.id);
+      return `<button class="pill cat-pill ${isOn ? '' : 'dimmed'}" data-cat="${c.id}" style="${isOn && !allActive ? 'border-color:' + c.color : ''}">
+        <span class="dot" style="background:${c.color}"></span>${escHtml(c.short)} (${cnt})
+      </button>`;
+    }).join('');
+
+    // Eras
+    const eEl = document.getElementById('eraPills');
+    eEl.innerHTML = ERAS.map(e =>
+      `<button class="pill ${state.era === e ? 'active' : ''}" data-era="${escHtml(e)}">${escHtml(e)}</button>`
+    ).join('');
+  }
+
+  function updateProgress() {
+    const done = checkedSet.size;
+    const total = SPOTS.length;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+    document.getElementById('progressText').textContent = `${done} / ${total} çekildi (%${pct})`;
+    document.getElementById('progressFill').style.width = `${pct}%`;
+  }
+
+  function render(shouldFit = false) {
+    const list = getFiltered();
+    document.getElementById('subtitleCount').textContent = `${list.length} / ${SPOTS.length} nokta gösteriliyor · 5 Rota`;
+    document.getElementById('mobileCount').textContent = list.length;
+    updateProgress();
+
+    markerLayer.clearLayers();
+    routeLayer.clearLayers();
+    markersById.clear();
+
+    if (state.showRoutes) {
+      ROUTES.forEach(r => {
+        if (state.routeId && state.routeId !== r.id) return;
+        const pts = SPOTS.filter(s => s.route === r.id)
+          .sort((a, b) => a.routeOrder - b.routeOrder)
+          .map(s => [s.lat, s.lng]);
+        if (pts.length > 1) {
+          L.polyline(pts, {
+            color: r.color, weight: 3, opacity: 0.58, dashArray: '7 7'
+          }).addTo(routeLayer);
+        }
+      });
+    }
+
+    const boundsPts = [];
+    list.forEach(spot => {
+      const m = L.marker([spot.lat, spot.lng], {
+        icon: makeIcon(spot, checkedSet.has(spot.id)),
+        zIndexOffset: spot.id === 'balikesir-han' ? 500 : (spot.mustShoot ? 200 : 0)
+      });
+      m.bindPopup(() => popupHtml(spot), { maxWidth: 340 });
+      m.on('click', () => {
+        state.selectedId = spot.id;
+        highlightListRow(spot.id);
+      });
+      m.addTo(markerLayer);
+      markersById.set(spot.id, m);
+      boundsPts.push([spot.lat, spot.lng]);
+    });
+
+    if (shouldFit && boundsPts.length) {
+      map.fitBounds(boundsPts, { padding: [36, 36], maxZoom: 16 });
+    }
+
+    const listEl = document.getElementById('spotList');
+    if (!list.length) {
+      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:#94a3b8;font-size:13px;">Filtrelere uyan nokta bulunamadı. Kategorileri veya aramayı sıfırlayın.</div>`;
+      return;
+    }
+
+    listEl.innerHTML = list.map(spot => {
+      const cat = CAT_MAP[spot.category] || { color: '#f59e0b', short: '' };
+      const done = checkedSet.has(spot.id);
+      const eras = (spot.eras || []).map(e => `<span class="era-mini">${escHtml(e)}</span>`).join('');
+      return `
+        <div class="spot-card ${done ? 'checked' : ''} ${state.selectedId === spot.id ? 'active' : ''}" data-spot-id="${escHtml(spot.id)}">
+          <button class="check-btn ${done ? 'done' : ''}" data-check-id="${escHtml(spot.id)}" title="Çekildi olarak işaretle">✓</button>
+          <div class="spot-meta">
+            <div class="spot-title">
+              <span class="dot" style="background:${cat.color}"></span>
+              <span>${escHtml(spot.name)}</span>
+              ${spot.mustShoot ? '<span class="star-tag">★</span>' : ''}
+            </div>
+            <div class="spot-sub">
+              <span>R${spot.route}#${spot.routeOrder}</span>
+              <span>· ${escHtml(spot.neighborhood)}</span>
+              ${eras}
+            </div>
+          </div>
+        </div>`;
+    }).join('');
+  }
+
+  function highlightListRow(id) {
+    document.querySelectorAll('.spot-card.active').forEach(el => el.classList.remove('active'));
+    const row = document.querySelector(`.spot-card[data-spot-id="${CSS.escape(id)}"]`);
+    if (row) {
+      row.classList.add('active');
+      row.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+  }
+
+  function toggleSpotChecked(id) {
+    if (checkedSet.has(id)) checkedSet.delete(id);
+    else checkedSet.add(id);
+    saveChecked();
+    render(false);
+    const m = markersById.get(id);
+    if (m && m.isPopupOpen()) {
+      const sp = SPOTS.find(x => x.id === id);
+      if (sp) m.setPopupContent(popupHtml(sp));
+    }
+  }
+
+  // Event listeners
+  document.getElementById('searchInput').addEventListener('input', e => {
+    state.search = e.target.value;
+    document.getElementById('searchClear').style.display = state.search ? 'block' : 'none';
+    render(false);
+  });
+  document.getElementById('searchClear').addEventListener('click', () => {
+    state.search = '';
+    document.getElementById('searchInput').value = '';
+    document.getElementById('searchClear').style.display = 'none';
+    render(false);
+  });
+
+  document.getElementById('toggleMust').addEventListener('click', e => {
+    state.mustOnly = !state.mustOnly;
+    e.currentTarget.classList.toggle('active', state.mustOnly);
+    render(false);
+  });
+  document.getElementById('toggleMultiEra').addEventListener('click', e => {
+    state.multiEraOnly = !state.multiEraOnly;
+    e.currentTarget.classList.toggle('active', state.multiEraOnly);
+    render(false);
+  });
+  document.getElementById('toggleUnchecked').addEventListener('click', e => {
+    state.uncheckedOnly = !state.uncheckedOnly;
+    e.currentTarget.classList.toggle('active', state.uncheckedOnly);
+    render(false);
+  });
+  document.getElementById('toggleRoutes').addEventListener('click', e => {
+    state.showRoutes = !state.showRoutes;
+    e.currentTarget.classList.toggle('active', state.showRoutes);
+    render(false);
+  });
+
+  document.getElementById('routePills').addEventListener('click', e => {
+    const btn = e.target.closest('[data-route]');
+    if (!btn) return;
+    state.routeId = Number(btn.dataset.route);
+    renderPills();
+    render(true);
+  });
+
+  document.getElementById('categoryPills').addEventListener('click', e => {
+    const btn = e.target.closest('[data-cat]');
+    if (!btn) return;
+    const cat = btn.dataset.cat;
+    if (state.activeCats.size === CATEGORIES.length) {
+      state.activeCats = new Set([cat]);
+    } else if (state.activeCats.has(cat)) {
+      if (state.activeCats.size === 1) state.activeCats = new Set(CATEGORIES.map(c => c.id));
+      else state.activeCats.delete(cat);
+    } else {
+      state.activeCats.add(cat);
+    }
+    renderPills();
+    render(false);
+  });
+
+  document.getElementById('resetCats').addEventListener('click', () => {
+    state.activeCats = new Set(CATEGORIES.map(c => c.id));
+    renderPills();
+    render(false);
+  });
+
+  document.getElementById('eraPills').addEventListener('click', e => {
+    const btn = e.target.closest('[data-era]');
+    if (!btn) return;
+    state.era = btn.dataset.era;
+    renderPills();
+    render(false);
+  });
+
+  document.getElementById('spotList').addEventListener('click', e => {
+    const chk = e.target.closest('[data-check-id]');
+    if (chk) {
+      e.stopPropagation();
+      toggleSpotChecked(chk.dataset.checkId);
+      return;
+    }
+    const card = e.target.closest('[data-spot-id]');
+    if (!card) return;
+    const id = card.dataset.spotId;
+    const spot = SPOTS.find(s => s.id === id);
+    if (!spot) return;
+    state.selectedId = id;
+    highlightListRow(id);
+    if (window.innerWidth <= 860) document.getElementById('sidebar').classList.remove('open');
+    map.flyTo([spot.lat, spot.lng], 17, { duration: 0.6 });
+    setTimeout(() => {
+      const m = markersById.get(id);
+      if (m) m.openPopup();
+    }, 350);
+  });
+
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('[data-toggle-id]');
+    if (btn) toggleSpotChecked(btn.dataset.toggleId);
+  });
+
+  document.getElementById('btnFit').addEventListener('click', () => render(true));
+
+  // Download helpers
+  function downloadBlob(filename, mime, content) {
+    const blob = new Blob([content], { type: mime });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  }
+
+  document.getElementById('btnJson').addEventListener('click', () => {
+    downloadBlob('fatih-galata-filtreli.json', 'application/json;charset=utf-8', JSON.stringify(getFiltered(), null, 2));
+  });
+
+  document.getElementById('btnKml').addEventListener('click', () => {
+    const items = getFiltered();
+    const escXml = v => String(v || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    const kmlColor = hex => {
+      const h = (hex || '#f59e0b').replace('#','');
+      return 'ff' + h.slice(4,6) + h.slice(2,4) + h.slice(0,2);
+    };
+    const styles = CATEGORIES.map(c =>
+      `<Style id="cat-${c.id}"><IconStyle><color>${kmlColor(c.color)}</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>`
+    ).join('\n');
+    const placemarks = items.map(sp => {
+      const desc = `<b>Dönem:</b> ${escXml((sp.eras||[]).join(', '))} (${escXml(sp.year)})<br/><b>Semt:</b> ${escXml(sp.neighborhood)}<br/><br/>${escXml(sp.summary)}<br/><br/><b>Çekim İpucu:</b> ${escXml(sp.photoTip)}<br/><b>Cumartesi:</b> ${escXml(sp.saturdayNote)}`;
+      return `<Placemark><name>${escXml(sp.name)}</name><styleUrl>#cat-${sp.category}</styleUrl><description><![CDATA[${desc}]]></description><Point><coordinates>${sp.lng},${sp.lat},0</coordinates></Point></Placemark>`;
+    }).join('\n');
+    const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Fatih &amp; Galata Seçili Noktalar (${items.length})</name>\n${styles}\n${placemarks}\n</Document></kml>`;
+    downloadBlob('fatih-galata-secili.kml', 'application/vnd.google-earth.kml+xml;charset=utf-8', kml);
+  });
+
+  // Mobile drawer
+  document.getElementById('mobileToggle').addEventListener('click', () => {
+    document.getElementById('sidebar').classList.add('open');
+  });
+  document.getElementById('mobileClose').addEventListener('click', () => {
+    document.getElementById('sidebar').classList.remove('open');
+  });
+
+  renderPills();
+  render(true);
+})();
+</script>
+</body>
+</html>
